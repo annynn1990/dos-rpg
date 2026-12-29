@@ -36,6 +36,136 @@ var palette = {
   blue: "#4b7794", green: "#668044"
 };
 
+var spriteRows = {
+  heroDown:[
+    ".......HH.......","......hHHh......",".....hHHHHh.....",".....hhHHhh.....",
+    "....hhsssshh....","....hssSSSsh....","....hssese sh....".replace(/ /g,""),
+    ".....hssss h.....".replace(/ /g,""),"......sSSs......",".....gRRRRg.....",
+    "....gRRRRRRg....","...gRRRbbRRRg...","...RRRRbbRRRR...","....RRRggRRR....",
+    ".....RRggRR.....",".....RRggRR.....","....RR....RR....","....kk....kk....",
+    "....kk....kk....","...kkk....kkk...","...kkk....kkk...","...kkkk..kkkk...","....kkkkkkkk....",".....kkkkkk....."
+  ],
+  heroUp:[
+    ".......HH.......","......hHHh......",".....hHHHHh.....","....hHHHHHHh....",
+    "....hhHHHHhh....","....hRRRRRRh....","...hRRggggRRh...","...RRRRggRRRR...",
+    "...RRRRRRRRRR...","....RRRRRRRR....","....RRRbbRRR....",".....RRbbRR.....",
+    ".....RRbbRR.....","....RR....RR....","....kk....kk....","...kkk....kkk...",
+    "....kk....kk....",".....kkkkkk.....","......kkkk......"
+  ],
+  heroSide:[
+    "......HHH.......",".....hHHHHh.....",".....hhHHHHh....",".....hsssssh....",
+    ".....hssSSSsh...","......hseseh....",".......ssss.....",".......sSSs.....",
+    "......gRRRRg....",".....gRRRRRRg...","....gRRRbbRRRg..","....RRRRbbRRRR..",
+    ".....RRRggRRR...","......RRggRR....","......RR...RR...",".....kk....kk...",
+    ".....kk....kk...","....kkkk..kkkk.."
+  ],
+  blueDown:[
+    ".......HH.......","......hHHh......",".....hHHHHh.....",".....hhHHhh.....",
+    "....hhsssshh....","....hssSSSsh....","....hssese sh....".replace(/ /g,""),".....hssssh......",
+    "......sSSs......",".....gBBBBg.....","....gBBBBBBg....","...gBBBbbBBB g...".replace(/ /g,""),
+    "...BBBBbbBBBB...","....BBBggBBB....",".....BBggBB.....",".....BBggBB.....",
+    "....BB....BB....","....kk....kk....","...kkk....kkk...","...kkkk..kkkk..."
+  ],
+  goldDown:[
+    ".......HH.......","......hHHh......",".....hHHHHh.....",".....hhHHhh.....",
+    "....hhsssshh....","....hssSSSsh....","....hssese sh....".replace(/ /g,""),".....hssssh......",
+    "......sSSs......",".....gYYYYg.....","....gYYYYYYg....","...gYYYbbYYYg...",
+    "...YYYYbbYYYY...","....YYYggYYY....",".....YYggYY.....",".....YYggYY.....",
+    "....YY....YY....","....kk....kk....","...kkk....kkk...","...kkkk..kkkk..."
+  ],
+  guard:[
+    ".......HH.......","......hHHh......",".....hHHHHh.....","....hhHHHHhh....",
+    "....hhsssshh....","....hssSSSsh....","....hsseessh....",".....hssssh.....",
+    "......sSSs......",".....gMMMMg.....","....gMMMMMMg....","...gMMMbbMMMg...",
+    "...MMMMbbMMMM...","....MMMggMMM....",".....MMggMM.....","....RR....RR....",
+    "...RRR....RRR...","...kkk....kkk..."
+  ],
+  oldMan:[
+    ".......WW.......","......wWWWw.....",".....wWWWWWWw...","....wwWWWWWWww..",
+    "....wwssssssww..","....wssSSSSssw..","....wssseesssw..",".....ssssss.....",
+    "......SSSS......",".....gGGGGg.....","....gGGGGGGg....","...gGGGbbGGGg...",
+    "...GGGGbbGGGG...","....GGGggGGG....",".....GGggGG.....","....kk....kk....",
+    "...kkk....kkk..."
+  ],
+  courier:[
+    ".......HH.......","......hHHh......",".....hHHHHh.....","....hhHHHHhh....",
+    "....hhsssshh....","....hssSSSsh....","....hsseessh....",".....hssssh.....",
+    "......sSSs......",".....gOOOOg.....","....gOOOOOOg....","...gOOOggOOOg...",
+    "...OOOOggOOOO...","....OOOggOOO....",".....OOggOO.....","....kk....kk....",
+    "...kkk....kkk..."
+  ],
+  bandit:[
+    ".......hh.......","......hHHh......",".....hhHHhh.....",".....hsssshh....",
+    "....hssSSSsh....","....hssese sh....".replace(/ /g,""),".....hssssh.....",
+    "......sSSs......",".....gDDDDg.....","....gDDDDDDg....","...gDDDbbDDDg...",
+    "...DDDDbbDDDD...","....DDDggDDD....","...ddDDggDDdd...","...dd......dd...",
+    "...kk......kk...","..kkk......kkk.."
+  ],
+  boss:[
+    "......HHHH......",".....hHHHHHh....","....hhHHHHHHh...","....hsssssssh...",
+    "...hssSSSSSssh..","...hssse e ssh..".replace(/ /g,""),"...hssssssss h..".replace(/ /g,""),
+    ".....sSSSSs.....","....gMMMMMMg....","...gMMMMMMMMg...","..gMMMbbbbMMMg..",
+    "..MMMMbbbbMMMM..","...MMMggggMMM...","...RRRRggRRRR...","...RRR....RRR...",
+    "..kkk......kkk..","..kkk......kkk.."
+  ],
+  wolf:[
+    ".............",".....wwww....","...wwWWWWww..","..wwWWWWWWWw.",
+    ".wwWWWWWWWWww","wwWWWWWWWWWWw","wwWWwWWWWwWWw","wwWWWWWWWWWWw",
+    ".wWWWWWWWWWw.","..wWWWWWWWw..","...wWWWWWw...","....ww.ww....",
+    "...kk...kk...","..kkk...kkk.."
+  ],
+  guardian:[
+    "......HHHH......",".....hHHHHHh....","....hhHHHHHHh...","....hsssssssh...",
+    "...hssSSSSSssh..","...hsse eessh..".replace(/ /g,""),"...hssssssssh...",
+    ".....sSSSSs.....","....gMMMMMMg....","...gMMMMMMMMg...","..gMMMbbbbMMMg..",
+    "..MMMMbbbbMMMM..","...MMMggggMMM...","...RRRRggRRRR...","...RRR....RRR...",
+    "..kkk......kkk..","..kkk......kkk.."
+  ]
+};
+
+function pixelColors(robe) {
+  var red=robe || "#8d3b31", lighter="#c56b4f", shadow="#562820";
+  if(robe==="#315c72") { red="#315c72"; lighter="#6091a7"; shadow="#203b50"; }
+  if(robe==="#a18a4d") { red="#9b8144"; lighter="#d4b66c"; shadow="#66532e"; }
+  if(robe==="#8d4936") { red="#6d4936"; lighter="#a17a53"; shadow="#433020"; }
+  return {
+    ".":null,"h":"#201810","H":"#4b3020","s":"#e3bd91","S":"#b77e61",
+    "e":"#2a1c15","r":shadow,"R":red,"l":lighter,"g":"#d7b66f",
+    "b":"#493526","k":"#241e18","m":"#858b83","M":"#d9d0ad",
+    "B":"#315c72","Y":"#a18a4d","D":"#5a4030","d":"#38291e",
+    "W":"#c5c2a7","w":"#88836f","O":"#9a5a3d"
+  };
+}
+function drawPixelSprite(x,y,rows,colors,scale,flip) {
+  var max=0,i,j,row,ch,offset;
+  for(i=0;i<rows.length;i++) if(rows[i].length>max) max=rows[i].length;
+  for(i=0;i<rows.length;i++) {
+    row=rows[i]; offset=Math.floor((max-row.length)/2);
+    for(j=0;j<row.length;j++) {
+      ch=row.charAt(j);
+      if(colors[ch]) {
+        var xx=flip ? max-1-(offset+j) : offset+j;
+        rect(x+xx*scale,y+i*scale,scale,scale,colors[ch]);
+      }
+    }
+  }
+}
+function spriteFor(kind,face) {
+  if(kind==="blue") return spriteRows.blueDown;
+  if(kind==="gold") return spriteRows.goldDown;
+  if(kind==="guard") return spriteRows.guard;
+  if(kind==="herbalist") return spriteRows.oldMan;
+  if(kind==="traveler") return spriteRows.courier;
+  if(kind==="bandit") return spriteRows.bandit;
+  if(kind==="boss") return spriteRows.boss;
+  if(kind==="wolf") return spriteRows.wolf;
+  if(kind==="guardian") return spriteRows.guardian;
+  if(face==="up") return spriteRows.heroUp;
+  if(face==="left" || face==="right") return spriteRows.heroSide;
+  return spriteRows.heroDown;
+}
+
+
 var maps = {
   town: {
     name: "太康城・南街",
@@ -108,11 +238,13 @@ var items = [];
 var quests = [];
 var journal = [];
 var state = {
-  name:"沈孤鴻", map:"town", x:5, y:5, steps:0,
+  name:"沈孤鴻", map:"town", x:5, y:5, steps:0, facing:"down",
   flags:{}, gold:35, exp:0, level:1, encounter:0
 };
 var battle = null;
 var currentActor = 0;
+var spritePixelScale = 2;
+var lastMoveTick = 0;
 
 function rect(x,y,w,h,color) {
   ctx.fillStyle = color;
@@ -196,45 +328,50 @@ function setMessage(s) {
   battleMessage = s;
   messageTimer = 180;
 }
+
 function drawTitle() {
   var x,y;
-  rect(0,0,640,400,"#171b16");
-  rect(8,8,624,384,"#6c6045");
-  rect(12,12,616,376,"#161f1d");
-  for (y=24;y<250;y+=16) {
-    for (x=20;x<620;x+=16) {
-      if (((x+y)/16)%3===0) rect(x,y,8,2,"#273b2d");
-    }
+  rect(0,0,640,480,"#171b16");
+  rect(8,8,624,464,"#6c6045");
+  rect(12,12,616,456,"#161f1d");
+  rect(18,18,604,444,"#24352b");
+  /* 山巒、雲霧與夕照均以像素塊逐層繪製 */
+  rect(465,42,92,92,"#8f805d");
+  rect(473,50,76,76,"#c2a875");
+  rect(482,59,58,58,"#d5bd89");
+  for(x=0;x<640;x+=8) {
+    rect(x,170+(x%7)*3,32,3,"#475c43");
+    rect(x,203+(x%9)*2,40,3,"#354b38");
   }
-  rect(0,248,640,152,"#26352b");
-  rect(0,292,640,108,"#192820");
-  /* 遠山與夕照 */
-  rect(452,40,82,82,"#b69a65");
-  rect(460,48,66,66,"#c8ad77");
-  rect(0,190,640,80,"#31483a");
-  rect(0,222,640,48,"#263c33");
-  for (x=0;x<640;x+=32) {
-    rect(x,208+(x%5)*3,45,4,"#405a42");
+  rect(0,238,640,242,"#26372a");
+  rect(0,292,640,188,"#1d2d23");
+  for(x=0;x<640;x+=24) {
+    rect(x,262+(x%6)*3,19,3,"#8c825e");
+    rect(x+7,315+(x%4)*5,23,2,"#69794d");
   }
-  rect(0,263,640,3,"#8b8060");
-  rect(0,277,640,2,"#6a7455");
-  /* 山門與松 */
-  rect(78,138,16,116,"#382d20");
-  rect(64,134,44,10,"#8a5735");
-  rect(72,121,27,8,"#b58b55");
-  rect(72,149,6,88,"#715034");
-  rect(92,149,6,88,"#715034");
-  for (x=28;x<110;x+=8) rect(x,116+(x%3)*3,10,60,"#203a2b");
-  for (x=520;x<610;x+=9) rect(x,160+(x%4)*2,12,80,"#1e392b");
-  text("太 康 年 間",320,65,38,"#e5d3a8","center");
+  /* 山門 */
+  rect(77,142,12,118,"#35271b"); rect(103,142,12,118,"#35271b");
+  rect(63,131,67,12,"#8c5635"); rect(70,123,54,8,"#c29b5e");
+  rect(70,149,9,106,"#765034"); rect(111,149,8,106,"#765034");
+  rect(78,169,34,7,"#1b241b");
+  /* 松樹 */
+  for(x=23;x<112;x+=9) {
+    rect(x,151+(x%4)*5,8,69,"#1e3828");
+    rect(x-5,165+(x%3)*6,17,7,"#31573a");
+  }
+  for(x=518;x<614;x+=10) {
+    rect(x,165+(x%5)*3,8,76,"#1c3526");
+    rect(x-5,179+(x%4)*4,17,7,"#335a39");
+  }
+  text("太 康 年 間",320,62,40,"#e8d7b3","center");
   text("TAI  KANG  CHRONICLES",320,112,12,"#cbb17a","center");
   text("山河有信　刀劍無言",320,155,18,"#e1d0a5","center");
-  darkFrame(178,202,284,94);
-  text("一段埋藏於太康年間的江湖舊事",320,216,15,"#e7d4a9","center");
-  text("新  開  始",320,247,18,"#f1dfb6","center");
-  text("在下："+state.name,320,326,14,"#ddc99b","center");
-  text("請輸入姓名後，按「開始遊戲」或 Enter",320,352,12,"#adbd9a","center");
-  text("本遊戲為原創故事與原創像素繪圖",320,377,10,"#788b72","center");
+  darkFrame(164,212,312,105);
+  text("一段埋藏於太康年間的江湖舊事",320,229,15,"#e7d4a9","center");
+  text("新　　開　　始",320,260,18,"#f1dfb6","center");
+  text("在下："+state.name,320,362,14,"#ddc99b","center");
+  text("按 Enter 踏入江湖",320,389,12,"#adbd9a","center");
+  text("原創故事．像素人物．回合制武俠",320,438,10,"#788b72","center");
 }
 function tileColor(c,x,y) {
   if (c==="g") return ((x*7+y*13)%4===0)?palette.grass2:(((x+y)%5===0)?palette.grass3:palette.grass);
@@ -245,90 +382,126 @@ function tileColor(c,x,y) {
   if (c==="~") return palette.water;
   return palette.wall;
 }
+
 function drawTile(x,y,c) {
-  var px=x*TILE, py=y*TILE, i;
+  var px=x*TILE, py=y*TILE, n;
   rect(px,py,TILE,TILE,tileColor(c,x,y));
-  if (c==="g") {
-    rect(px+5+(x*7%17),py+6+(y*5%15),2,3,"#8ca05b");
-    rect(px+22,py+20,2,2,"#344f34");
-  } else if (c===".") {
-    rect(px+4,py+7,5,2,"#d0b88b");
-    rect(px+18,py+23,7,2,"#90754e");
-  } else if (c==="H") {
-    rect(px,py+3,32,5,palette.roof3);
-    for(i=3;i<32;i+=8) rect(px+i,py+10,2,16,"#bd7950");
-    rect(px+3,py+26,26,4,"#4d3525");
-    rect(px+9,py+13,5,5,"#dfb878");
-  } else if (c==="T") {
-    rect(px+13,py+18,7,13,"#5a3c26");
-    rect(px+5,py+7,23,18,palette.leaf2);
-    rect(px+10,py+2,15,19,palette.leaf);
-    rect(px+9,py+10,5,5,palette.leaf3);
-    rect(px+21,py+15,5,5,"#416d3d");
-  } else if (c==="s") {
-    rect(px+3,py+5,8,3,"#aea184");
-    rect(px+18,py+18,9,4,"#625b4a");
-    rect(px+11,py+27,5,2,"#b1a184");
-  } else if (c==="~") {
-    rect(px+4,py+8,14,2,palette.water2);
-    rect(px+18,py+22,10,2,palette.water2);
+  if(c==="g") {
+    rect(px+4+(x*7%20),py+4+(y*5%22),2,2,"#91a565");
+    rect(px+19,py+9+(x%5),2,4,"#789052");
+    rect(px+8,py+24,3,2,"#405d38");
+    if((x*3+y*7)%11===0) {
+      rect(px+14,py+13,3,3,"#c2ad74");
+      rect(px+13,py+12,5,1,"#e2cb8d");
+    }
+  } else if(c===".") {
+    rect(px+2,py+3,10,3,"#c6ae7f");
+    rect(px+17,py+8,9,2,"#987d54");
+    rect(px+7,py+21,6,3,"#8c754f");
+    rect(px+21,py+25,8,2,"#d1b889");
+    rect(px+14,py+15,3,2,"#89724e");
+  } else if(c==="H") {
+    rect(px,py,32,7,"#5b3025");
+    rect(px+1,py+2,30,4,"#9f563b");
+    rect(px+3,py+8,26,17,"#8c4933");
+    for(n=3;n<30;n+=7) {
+      rect(px+n,py+8,2,16,"#bd7950");
+      rect(px+n+2,py+11,2,12,"#713b2c");
+    }
+    rect(px+2,py+25,28,4,"#4c3425");
+    rect(px+5,py+28,22,2,"#d0a16a");
+  } else if(c==="T") {
+    rect(px+13,py+17,7,15,"#62422a");
+    rect(px+4,py+9,25,18,"#203f2b");
+    rect(px+7,py+4,20,20,"#2c5936");
+    rect(px+10,py+1,13,18,"#426b3f");
+    rect(px+9,py+9,6,6,"#63854c");
+    rect(px+20,py+13,5,5,"#547c43");
+    rect(px+4,py+19,6,5,"#294b32");
+    rect(px+22,py+6,4,4,"#6c8c4e");
+    rect(px+14,py+25,4,4,"#8a744b");
+  } else if(c==="s") {
+    rect(px+2,py+4,10,6,"#999079");
+    rect(px+4,py+5,7,2,"#c0b393");
+    rect(px+17,py+15,12,7,"#625d50");
+    rect(px+19,py+16,8,2,"#aaa087");
+    rect(px+8,py+26,8,4,"#5d584b");
+    rect(px+10,py+26,5,1,"#b4a98a");
+  } else if(c==="~") {
+    rect(px+2,py+7,16,2,palette.water2);
+    rect(px+13,py+15,15,2,"#315b66");
+    rect(px+5,py+24,19,2,palette.water2);
+    rect(px+20,py+5,7,2,"#80a1a0");
   } else {
     rect(px+2,py+2,28,28,"#3e3629");
     rect(px+5,py+5,22,22,"#796b50");
+    rect(px+8,py+8,16,3,"#9c8b69");
   }
 }
-function drawPerson(px,py,robe,hair,skin,weapon,large) {
-  var k=large?2:1, w=large?64:32, h=large?64:32, ox=px+(w-32*k)/2, oy=py+(h-32*k)/2;
-  function p(a,b,c,d,col) { rect(ox+a*k,oy+b*k,c*k,d*k,col); }
-  p(8,27,16,3,"#30271d");
-  p(10,23,5,7,"#3b2b22"); p(18,23,5,7,"#3b2b22");
-  p(8,13,17,12,robe); p(5,15,5,10,robe); p(23,15,5,10,robe);
-  p(10,15,13,2,"#dfc58b");
-  p(11,5,11,10,skin); p(9,3,15,5,hair); p(11,1,11,4,hair);
-  p(13,9,2,2,"#231b15"); p(19,9,2,2,"#231b15");
-  p(12,0,10,2,weapon||hair);
-  if (weapon) { p(25,14,2,13,weapon); p(24,12,4,2,"#d5c79c"); }
+
+function drawPerson(px,py,robe,hair,skin,weapon,large,kind) {
+  var style=kind || "hero";
+  var rows=spriteFor(style,state.facing || "down");
+  var scale=large?3:2;
+  var colors=pixelColors(robe);
+  if(kind==="herbalist") colors.W="#ded2b4";
+  rect(px+6,py+21,21,5,"#2a241b");
+  rect(px+8,py+22,16,2,"#55432c");
+  drawPixelSprite(px,py-(large?0:27),rows,colors,scale,kind==="hero" && state.facing==="right");
+  if(!large) {
+    rect(px+12,py+13,2,1,"#d8c89e");
+  }
 }
+
 function drawMap() {
-  var m=currentMap(), x,y,n;
+  var m=currentMap(),x,y,npc;
   for(y=0;y<HEIGHT;y++) for(x=0;x<WIDTH;x++) drawTile(x,y,m.rows[y].charAt(x));
   if(state.map==="town") {
-    rect(64,62,128,4,"#c38c54");
-    rect(64,66,128,3,"#4d3525");
-    rect(448,62,128,4,"#c38c54");
-    rect(448,66,128,3,"#4d3525");
-    text("悅來客棧",128,83,13,"#f1d9a4","center");
-    text("振遠鏢局",512,83,13,"#f1d9a4","center");
+    rect(50,58,148,5,"#4d3525"); rect(52,53,144,4,"#c38c54");
+    rect(420,58,166,5,"#4d3525"); rect(422,53,162,4,"#c38c54");
+    text("悅 來 客 棧",124,72,12,"#efd39d","center");
+    text("振 遠 鏢 局",502,72,12,"#efd39d","center");
+    rect(64,172,3,34,"#5d4428"); rect(73,168,2,38,"#bd965e");
+    rect(58,168,16,5,"#c5a16b");
   }
-  for(n=0;n<npcs.length;n++) {
-    var npc=npcs[n];
-    if(npc.map===state.map) {
-      drawPerson(npc.x*TILE,npc.y*TILE,"#8d4936","#29211b","#d5ad80","#c8b98e",false);
-      rect(npc.x*TILE-4,npc.y*TILE-10,40,13,"#261c13");
-      text(npc.avatar,npc.x*TILE+16,npc.y*TILE-10,11,"#f0dca9","center");
+  if(state.map==="forest") {
+    rect(264,94,4,35,"#63462c");
+    rect(249,98,34,5,"#6b8b4c");
+    rect(255,88,22,12,"#315f3b");
+    rect(285,205,15,4,"#c5b48a");
+    rect(312,215,10,3,"#81765c");
+  }
+  for(npc=0;npc<npcs.length;npc++) {
+    var person=npcs[npc];
+    if(person.map===state.map) {
+      var kind=person.id==="guard"?"guard":(person.id==="herbalist"?"herbalist":(person.id==="traveler"?"traveler":"bandit"));
+      drawPerson(person.x*TILE,person.y*TILE,"#8d4936","#29211b","#d5ad80","#c8b98e",false,kind);
+      rect(person.x*TILE-5,person.y*TILE-15,42,13,"#261c13");
+      text(person.avatar,person.x*TILE+16,person.y*TILE-14,11,"#f0dca9","center");
     }
   }
-  /* 隊伍同伴跟隨主角 */
-  drawPerson((state.x-1)*TILE,state.y*TILE,"#315c72","#29211b","#d5ad80","#c8b98e",false);
-  drawPerson((state.x-2)*TILE,state.y*TILE,"#a18a4d","#33261b","#d5ad80","#d2c08d",false);
-  drawPerson(state.x*TILE,state.y*TILE,"#8b3b31","#241d18","#dfb88e","#d6c28f",false);
+  drawPerson((state.x-1)*TILE,state.y*TILE,"#315c72","#29211b","#d5ad80","#c8b98e",false,"blue");
+  drawPerson((state.x-2)*TILE,state.y*TILE,"#a18a4d","#33261b","#d5ad80","#d2c08d",false,"gold");
+  drawPerson(state.x*TILE,state.y*TILE,"#8b3b31","#241d18","#dfb88e","#d6c28f",false,"hero");
   rect(8,8,202,23,"#241d13");
   text(m.name,17,11,14,"#f0ddb0");
   text("太康七年・秋",623,11,12,"#ead7a7","right");
 }
+
 function drawPortrait(x,y,index) {
-  var c=party[index];
-  rect(x,y,45,48,"#24170e");
-  rect(x+2,y+2,41,44,"#b8a06d");
-  rect(x+4,y+4,37,40,"#3c473b");
-  rect(x+14,y+10,18,18,"#d6ad83");
-  rect(x+11,y+7,23,8,"#2d2119");
-  rect(x+11,y+7,5,20,"#2d2119");
-  rect(x+17,y+18,3,2,"#231a13");
-  rect(x+27,y+18,3,2,"#231a13");
-  rect(x+11,y+28,23,11,c.robe);
-  rect(x+14,y+30,17,2,"#dbc68e");
-  if(c.hp<=0) rect(x+4,y+4,37,40,"#554c42");
+  var c=party[index], robe=c.robe, rows=index===1?spriteRows.blueDown:(index===2?spriteRows.goldDown:spriteRows.heroDown);
+  var colors=pixelColors(robe);
+  rect(x,y,58,78,"#1e160e");
+  rect(x+2,y+2,54,74,"#ad8b50");
+  rect(x+4,y+4,50,70,index===1?"#526f70":(index===2?"#7a6841":"#52614c"));
+  rect(x+7,y+7,44,64,"#30382c");
+  drawPixelSprite(x+6,y+5,rows,colors,3,false);
+  rect(x+7,y+67,44,5,"#39271a");
+  rect(x+10,y+68,38,2,"#d0b36f");
+  if(c.hp<=0) {
+    rect(x+4,y+4,50,70,"#574d40");
+    text("昏",x+29,y+26,17,"#e2d2a9","center");
+  }
 }
 function drawBar(x,y,w,h,value,max,color) {
   var part=max>0?Math.max(0,Math.min(1,value/max)):0;
@@ -336,43 +509,52 @@ function drawBar(x,y,w,h,value,max,color) {
   rect(x+1,y+1,w-2,h-2,"#5d5542");
   rect(x+2,y+2,Math.floor((w-4)*part),h-4,color);
 }
+
 function drawStatusPanel() {
-  var i,x;
-  rect(0,256,640,144,"#17150f");
+  var i,x,cardY=271;
+  rect(0,256,640,224,"#17150f");
   rect(0,256,640,3,"#b18c54");
   for(i=0;i<party.length;i++) {
-    x=12+i*210;
-    drawPortrait(x,273,i);
-    text(party[i].name,x+54,270,14,"#e7d5ab");
-    text(party[i].role,x+54,290,11,"#bda979");
-    text("氣",x+54,309,10,"#d8c69e");
-    drawBar(x+69,310,105,9,party[i].hp,party[i].maxHp,palette.red);
-    text(party[i].hp+"/"+party[i].maxHp,x+180,308,10,"#d6c59f","right");
-    text("內",x+54,327,10,"#d8c69e");
-    drawBar(x+69,328,105,8,party[i].mp,party[i].maxMp,palette.blue);
-    text(party[i].mp+"/"+party[i].maxMp,x+180,326,10,"#d6c59f","right");
-    text("攻 "+party[i].atk+"　防 "+party[i].def,x+54,347,10,"#a99a77");
+    x=9+i*210;
+    darkFrame(x,cardY,202,180);
+    drawPortrait(x+8,cardY+13,i);
+    text(party[i].name,x+78,cardY+13,15,"#ecd9ac");
+    text(party[i].role,x+78,cardY+34,11,"#bba574");
+    text("等級 "+state.level,x+78,cardY+53,10,"#9e987d");
+    text("氣",x+77,cardY+72,10,"#e1c69a");
+    drawBar(x+93,cardY+73,93,9,party[i].hp,party[i].maxHp,"#a83f32");
+    text(party[i].hp+"/"+party[i].maxHp,x+188,cardY+71,9,"#dbc99d","right");
+    text("術",x+77,cardY+92,10,"#e1c69a");
+    drawBar(x+93,cardY+93,93,9,party[i].mp,party[i].maxMp,"#63844c");
+    text(party[i].mp+"/"+party[i].maxMp,x+188,cardY+91,9,"#dbc99d","right");
+    text("力",x+77,cardY+112,10,"#e1c69a");
+    drawBar(x+93,cardY+113,93,9,party[i].sp||0,party[i].maxSp||60,"#47748c");
+    text((party[i].sp||0)+"/"+(party[i].maxSp||60),x+188,cardY+111,9,"#dbc99d","right");
+    line(x+10,cardY+137,x+190,cardY+137,"#695238");
+    text("攻 "+party[i].atk+"　防 "+party[i].def,x+14,cardY+146,10,"#bba87c");
   }
-  line(213,270,213,390,"#625039");
-  line(423,270,423,390,"#625039");
-  text("等級 "+state.level+"　經驗 "+state.exp+"/"+(state.level*35),16,371,10,"#9f9576");
-  text("銀兩 "+state.gold,625,371,11,"#d7bb7d","right");
+  text("經驗 "+state.exp+"/"+(state.level*35),16,459,10,"#9f9576");
+  text("銀兩 "+state.gold,625,459,11,"#d7bb7d","right");
 }
+
 function drawDialog() {
   if(!dialogData) return;
-  frame(14,264,612,126);
-  rect(24,275,64,91,"#2c2519");
-  rect(27,278,58,85,"#c8b48a");
-  drawPerson(40,295,"#8c4937","#292019","#d7b18b","#d2c28e",true);
-  text(dialogData.name,105,278,16,"#7d3a29");
-  line(104,301,604,301,"#aa9162");
-  var str=dialogData.lines[dialogIndex]||"", max=27, i=0, row=0;
+  frame(12,264,616,205);
+  rect(24,278,93,165,"#241b12");
+  rect(27,281,87,159,"#c5ae7a");
+  rect(30,284,81,153,"#364536");
+  var portraitRows=dialogData.id==="herbalist"?spriteRows.oldMan:(dialogData.id==="guard"?spriteRows.guard:(dialogData.id==="traveler"?spriteRows.courier:spriteRows.bandit));
+  drawPixelSprite(38,294,portraitRows,pixelColors("#8d4936"),4,false);
+  text(dialogData.name,132,280,17,"#783725");
+  line(131,306,606,306,"#a58c5e");
+  var str=dialogData.lines[dialogIndex]||"", max=24, i=0, row=0;
   while(i<str.length) {
-    text(str.substr(i,max),106,313+row*24,16,"#282015");
+    text(str.substr(i,max),134,322+row*29,17,"#282015");
     i+=max; row++;
   }
-  text(dialogIndex<dialogData.lines.length-1?"Enter／空白鍵　繼續 ▼":"Enter／空白鍵　結束對話 ×",604,367,11,"#6a5130","right");
+  text(dialogIndex<dialogData.lines.length-1?"Enter／空白鍵　繼續 ▼":"Enter／空白鍵　結束對話 ×",604,441,11,"#6a5130","right");
 }
+
 function drawField() {
   drawMap();
   if(dialogData) drawDialog();
@@ -418,83 +600,68 @@ function findItem(name) {
   for(i=0;i<items.length;i++) if(items[i].name===name) return items[i];
   return null;
 }
+
 function drawBattleBackground() {
   var x,y;
-  rect(0,0,640,256,"#77784d");
-  rect(0,0,640,95,"#7d8460");
-  rect(0,95,640,161,"#9a8b5f");
-  rect(0,65,640,42,"#69764c");
+  rect(0,0,640,256,"#7d8460");
+  rect(0,0,640,94,"#8b906b");
+  rect(0,94,640,162,"#a08b60");
+  for(x=0;x<640;x+=8) {
+    rect(x,73+(x%7)*2,28,3,"#75825c");
+    rect(x+11,101+(x%9)*2,31,3,"#6b784e");
+  }
   for(x=0;x<640;x+=32) {
-    rect(x,118+(x%5)*5,17,3,"#b5a174");
-    rect(x+12,190+(x%4)*3,11,3,"#76684b");
+    rect(x,147+(x%5)*5,17,3,"#c1a87a");
+    rect(x+12,211+(x%4)*3,11,3,"#7b694b");
   }
-  rect(30,42,180,4,"#586645");
-  rect(30,46,180,2,"#3f583b");
-  rect(430,54,190,4,"#586645");
-  rect(430,58,190,2,"#3f583b");
+  rect(30,43,180,4,"#586645"); rect(30,47,180,2,"#3f583b");
+  rect(430,55,190,4,"#586645"); rect(430,59,190,2,"#3f583b");
+  rect(0,244,640,12,"#746344");
 }
+
 function drawEnemy() {
-  var e=battle, x=430, y=63;
-  if(!e) return;
-  if(e.kind==="wolf") {
-    rect(x+20,y+55,112,38,"#403a30");
-    rect(x+94,y+30,45,42,"#554a37");
-    rect(x+122,y+42,30,20,"#5d503a");
-    rect(x+124,y+28,10,20,"#3d3427");
-    rect(x+100,y+25,8,28,"#403629");
-    rect(x+34,y+85,15,34,"#3e3428");
-    rect(x+108,y+85,15,34,"#3e3428");
-    rect(x+147,y+48,8,5,"#e0c276");
-    rect(x+16,y+63,20,12,"#554936");
-    rect(x+12,y+65,11,5,"#30271d");
-  } else {
-    var robe=e.kind==="boss"?"#69402f":"#51463a";
-    rect(x+36,y+100,28,26,"#34271c");
-    rect(x+76,y+100,28,26,"#34271c");
-    rect(x+30,y+50,88,64,robe);
-    rect(x+18,y+57,24,52,robe);
-    rect(x+108,y+57,24,52,robe);
-    rect(x+50,y+21,52,43,"#d0a47b");
-    rect(x+43,y+15,66,20,"#282018");
-    rect(x+45,y+20,12,30,"#282018");
-    rect(x+86,y+20,15,30,"#282018");
-    rect(x+61,y+40,5,4,"#211912");
-    rect(x+88,y+40,5,4,"#211912");
-    rect(x+50,y+72,48,8,"#c4a267");
-    rect(x+126,y+67,8,77,"#9e9c8a");
-    rect(x+122,y+59,16,11,"#dfd0a8");
+  var rows=spriteFor(battle.kind,"down"), colors=pixelColors("#6d4637");
+  var sc=battle.kind==="wolf"?5:4;
+  rect(406,205,178,9,"#625339");
+  rect(421,204,148,5,"#9a8256");
+  drawPixelSprite(445,44,rows,colors,sc,false);
+  if(battle.kind==="boss" || battle.kind==="guardian") {
+    rect(512,70,4,112,"#b8aa81");
+    rect(505,61,18,10,"#d4c79d");
+    rect(508,54,12,8,"#665b45");
   }
 }
+
 function drawBattleMenu() {
-  var opts, i, x=20, y=143;
-  if(battleSub==="magic") opts=["烈火符　內力 8","回春術　內力 10","返回"];
+  var opts, i, x=18, y=119;
+  if(battleSub==="magic") opts=["烈火符　仙術 8","回春術　仙術 10","返回"];
   else if(battleSub==="items") opts=["金創藥　×"+itemCount("金創藥"),"回元散　×"+itemCount("回元散"),"返回"];
   else opts=["攻擊","奇術","物品","撤退"];
-  darkFrame(x,y,178,opts.length*26+23);
+  frame(x,y,190,opts.length*27+25);
   for(i=0;i<opts.length;i++) {
     if(i===battleMenu) {
-      rect(x+11,y+10+i*26,154,22,"#b99a5b");
-      text("▶",x+17,y+12+i*26,13,"#3a2413");
-      text(opts[i],x+37,y+12+i*26,14,"#24170f");
+      rect(x+12,y+11+i*27,164,23,"#bda06c");
+      text("▶",x+18,y+14+i*27,13,"#49301b");
+      text(opts[i],x+41,y+14+i*27,14,"#24170f");
     } else {
-      text(opts[i],x+37,y+12+i*26,14,"#e2d1a9");
+      text(opts[i],x+41,y+14+i*27,14,"#463521");
     }
   }
 }
+
 function drawBattle() {
   drawBattleBackground();
   text("江湖爭鋒",20,12,17,"#f1d8a3");
   text("太康七年・秋",620,15,12,"#f0d9a9","right");
   drawEnemy();
-  text(battle.name,502,24,17,"#fff0ca","center");
-  text("敵方氣血",500,133,11,"#f0dcb5","center");
-  drawBar(405,151,196,12,battle.hp,battle.maxHp,"#a83e32");
+  text(battle.name,503,24,17,"#fff0ca","center");
+  text("敵方氣血",500,184,11,"#f0dcb5","center");
+  drawBar(405,201,196,12,battle.hp,battle.maxHp,"#a83e32");
   drawBattleMenu();
-  frame(215,183,392,58);
-  text(battleMessage,411,202,14,"#2c2116","center");
+  frame(224,184,382,55);
+  text(battleMessage,415,202,13,"#2c2116","center");
   drawStatusPanel();
-  if(battleSub==="magic" || battleSub==="items") text("選擇指令　↑ ↓　Enter",605,244,9,"#eddbb6","right");
-  else text("輪到："+party[currentActor].name+"　↑ ↓ 選擇　Enter 確認",605,244,10,"#eddbb6","right");
+  text("輪到："+party[currentActor].name+"　↑ ↓ 選擇　Enter 確認",605,244,10,"#eddbb6","right");
 }
 function draw() {
   if(mode==="title") drawTitle();
@@ -575,9 +742,14 @@ function changeMap(to,x,y) {
   setMessage("你來到"+maps[to].name+"。");
   draw();
 }
+
 function move(dx,dy) {
   var nx=state.x+dx, ny=state.y+dy, i, ex;
-  if(blocked(nx,ny)) return;
+  if(dx<0) state.facing="left";
+  else if(dx>0) state.facing="right";
+  else if(dy<0) state.facing="up";
+  else state.facing="down";
+  if(blocked(nx,ny)) { draw(); return; }
   state.x=nx; state.y=ny; state.steps++;
   ex=currentMap().exits;
   for(i=0;i<ex.length;i++) {
@@ -593,21 +765,16 @@ function move(dx,dy) {
     }
   }
   if(state.map==="forest" && nx===6 && ny===5 && !state.flags.firstBandit) {
-    state.flags.firstBandit=true;
-    beginBattle("bandit");
-    return;
+    state.flags.firstBandit=true; beginBattle("bandit"); return;
   }
   if(state.map==="forest" && nx===15 && ny===5 && !state.flags.leaderDefeated) {
-    beginBattle("boss");
-    return;
+    beginBattle("boss"); return;
   }
   if(state.map==="cave" && nx===14 && ny===5 && !state.flags.guardianDefeated) {
-    beginBattle("guardian");
-    return;
+    beginBattle("guardian"); return;
   }
   if(state.map==="forest" && state.steps%9===0 && Math.random()<0.22) {
-    beginBattle("wolf");
-    return;
+    beginBattle("wolf"); return;
   }
   draw();
 }
@@ -787,13 +954,13 @@ function loadGame(file) {
 function startGame() {
   state.name=(nameInput.value||"沈孤鴻").substr(0,8);
   party=[
-    {name:state.name,role:"劍客",hp:108,maxHp:108,mp:42,maxMp:42,atk:17,def:7,robe:"#8b3b31"},
-    {name:"柳青",role:"醫者",hp:86,maxHp:86,mp:62,maxMp:62,atk:11,def:5,robe:"#315c72"},
-    {name:"秦牧",role:"刀客",hp:120,maxHp:120,mp:28,maxMp:28,atk:19,def:9,robe:"#a18a4d"}
+    {name:state.name,role:"劍客",hp:108,maxHp:108,mp:42,maxMp:42,atk:17,def:7,robe:"#8b3b31",sp:60,maxSp:60},
+    {name:"柳青",role:"醫者",hp:86,maxHp:86,mp:62,maxMp:62,atk:11,def:5,robe:"#315c72",sp:70,maxSp:70},
+    {name:"秦牧",role:"刀客",hp:120,maxHp:120,mp:28,maxMp:28,atk:19,def:9,robe:"#a18a4d",sp:55,maxSp:55}
   ];
   items=[{name:"金創藥",count:3},{name:"回元散",count:2}];
   quests=[]; journal=[];
-  state.map="town"; state.x=5; state.y=5; state.gold=35; state.exp=0; state.level=1; state.steps=0;
+  state.map="town"; state.x=5; state.y=5; state.facing="down"; state.gold=35; state.exp=0; state.level=1; state.steps=0;
   state.flags={}; state.encounter=0;
   addJournal("太康七年秋，你與同伴來到太康城。");
   mode="field"; draw();
