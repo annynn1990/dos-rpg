@@ -1,133 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#101b20">
-  <meta name="description" content="太康年間——一款以古典武俠世界為舞台的復古像素角色扮演遊戲。">
-  <title>太康年間｜江湖舊夢</title>
-  <link rel="stylesheet" href="./style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="太康年間：仿 DOS 年代俯視像素場景與回合制武俠 RPG。">
+<title>太康年間 DOS RPG</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="game-frame">
-    <header class="topbar">
-      <div class="brand-mark">康</div>
-      <div class="brand-copy">
-        <div class="eyebrow">ANCIENT WUXIA ROLE-PLAYING ADVENTURE</div>
-        <h1>太康年間 <span>・</span> 江湖舊夢</h1>
-      </div>
-      <div class="top-meta"><span class="live-dot"></span> 太康七年・秋</div>
-    </header>
-
-    <section id="title-screen" class="title-screen">
-      <div class="title-art" aria-hidden="true">
-        <div class="moon"></div><div class="mountain mountain-back"></div>
-        <div class="mountain mountain-front"></div><div class="pine pine-one"></div>
-        <div class="pine pine-two"></div><div class="river"></div>
-        <div class="title-seal">太康<br>七年</div>
-      </div>
-      <div class="title-content">
-        <div class="title-kicker">一段失落於史冊之外的江湖傳奇</div>
-        <h2>太康年間</h2>
-        <p class="title-subtitle">山河有信，刀劍無言。</p>
-        <p class="intro-copy">太康七年，洛水連夜泛起赤光。失蹤的鏢隊、無主的古劍，以及一枚刻著前朝年號的銅印，讓沉寂多年的江湖再起波瀾。</p>
-        <label class="name-label" for="hero-name">俠士姓名</label>
-        <input id="hero-name" maxlength="8" value="無名" autocomplete="off">
-        <button id="begin-button" class="primary-button">踏入江湖 <span>→</span></button>
-        <div class="title-foot">方向鍵 / WASD 移動　・　空白鍵 / Enter 交談　・　I 背包　・　J 任務</div>
-      </div>
-    </section>
-
-    <section id="game-shell" class="game-shell" hidden>
-      <div class="game-heading">
-        <div><span class="chapter-tag">第一回</span><strong id="location-name">太康城・南街</strong></div>
-        <div class="weather-line" id="world-time">秋風微涼　／　日暮</div>
-      </div>
-      <div class="play-layout">
-        <section class="stage-column">
-          <div class="stage-wrap">
-            <canvas id="world" width="640" height="448" aria-label="太康年間遊戲地圖"></canvas>
-            <div id="dialog-panel" class="dialog-panel" hidden>
-              <div class="dialog-avatar" id="dialog-avatar">客</div>
-              <div class="dialog-body">
-                <div class="dialog-speaker" id="dialog-speaker">說話者</div>
-                <p id="dialog-text"></p>
-                <button id="dialog-next" class="small-action">繼續　▼</button>
-              </div>
-            </div>
-            <div id="battle-panel" class="battle-panel" hidden>
-              <div class="battle-topline"><span>江湖爭鋒</span><span id="enemy-level">敵方</span></div>
-              <div class="battle-scene">
-                <div class="enemy-portrait" id="enemy-art"><span>敵</span></div>
-                <div class="battle-versus">VS</div>
-                <div class="hero-portrait"><span>俠</span></div>
-              </div>
-              <div class="enemy-name" id="enemy-name">山賊</div>
-              <div class="enemy-health"><div id="enemy-health-fill"></div></div>
-              <div class="battle-message" id="battle-message">刀光一閃，戰鬥開始！</div>
-              <div class="battle-actions">
-                <button data-action="attack">普通攻擊 <kbd>A</kbd></button>
-                <button data-action="skill">破風劍 <kbd>S</kbd></button>
-                <button data-action="item">使用藥品 <kbd>H</kbd></button>
-                <button data-action="escape">撤退 <kbd>Q</kbd></button>
-              </div>
-            </div>
-          </div>
-          <div class="stage-caption"><span><i class="keycap">↑</i><i class="keycap">↓</i><i class="keycap">←</i><i class="keycap">→</i> 移動</span><span>探索世界，與人物交談，尋找江湖線索。</span><span id="map-coord">X 00 / Y 00</span></div>
-          <div class="message-box">
-            <div class="message-title">江湖見聞 <span>FIELD NOTES</span></div>
-            <div id="event-log" class="event-log"><p>秋風入城。太康七年的故事，從此刻開始。</p></div>
-          </div>
-        </section>
-
-        <aside class="side-panel">
-          <section class="paper-card character-card">
-            <div class="card-heading"><span>俠士狀態</span><small>STATUS</small></div>
-            <div class="character-line"><div class="mini-avatar">俠</div><div><strong id="character-name">無名</strong><small id="character-title">初入江湖</small></div></div>
-            <div class="level-row"><span id="level-label">等級 1</span><span id="exp-label">經驗 0 / 30</span></div>
-            <div class="exp-track"><div id="exp-fill"></div></div>
-            <div class="stat-line"><span>氣血</span><div class="meter hp-meter"><i id="hp-fill"></i></div><b id="hp-label">100 / 100</b></div>
-            <div class="stat-line"><span>內力</span><div class="meter mp-meter"><i id="mp-fill"></i></div><b id="mp-label">30 / 30</b></div>
-            <div class="stat-grid"><div><small>攻擊</small><b id="atk-label">12</b></div><div><small>防禦</small><b id="def-label">5</b></div><div><small>身法</small><b id="agi-label">8</b></div><div><small>銀兩</small><b id="gold-label">20</b></div></div>
-          </section>
-
-          <section class="paper-card tabs-card">
-            <div class="tab-buttons">
-              <button class="tab-button active" data-tab="quest">行旅</button>
-              <button class="tab-button" data-tab="inventory">行囊</button>
-              <button class="tab-button" data-tab="journal">札記</button>
-            </div>
-            <div id="tab-quest" class="tab-content">
-              <div class="quest-title">當前事略</div>
-              <div id="quest-list"><p class="muted-copy">尚未接獲江湖委託。</p></div>
-            </div>
-            <div id="tab-inventory" class="tab-content" hidden>
-              <div class="quest-title">隨身物品</div>
-              <div id="inventory-list" class="inventory-list"></div>
-              <div class="inventory-note">藥品可於交戰時使用。</div>
-            </div>
-            <div id="tab-journal" class="tab-content" hidden>
-              <div class="quest-title">旅途札記</div>
-              <div id="journal-list" class="journal-list">太康七年，秋。</div>
-            </div>
-          </section>
-
-          <section class="paper-card quick-card">
-            <div class="card-heading"><span>行動</span><small>COMMAND</small></div>
-            <div class="quick-grid">
-              <button id="talk-button"><b>交</b><span>交談</span></button>
-              <button id="status-button"><b>人</b><span>人物</span></button>
-              <button id="bag-button"><b>囊</b><span>行囊</span></button>
-              <button id="quest-button"><b>事</b><span>事略</span></button>
-            </div>
-            <div class="save-actions"><button id="export-save">匯出存檔</button><button id="import-save">載入存檔</button><input id="save-file" type="file" accept="application/json" hidden></div>
-            <p class="save-hint">存檔以檔案方式保存，不會上傳或傳送個人資料。</p>
-          </section>
-        </aside>
-      </div>
-      <footer class="bottom-bar"><span>太康年間 <b>v0.1</b></span><span>原生 HTML・CSS・JavaScript　／　無外部素材與服務</span><button id="sound-toggle" aria-pressed="false">音效：關</button></footer>
-    </section>
-  </main>
-  <script src="./game.js"></script>
+<div id="dos-machine">
+  <div id="machine-heading">太康年間　DOS ROLE PLAYING GAME <span>VGA 640 × 400</span></div>
+  <div id="screen-frame">
+    <canvas id="screen" width="640" height="400">您的瀏覽器不支援 Canvas。</canvas>
+  </div>
+  <div id="entry-line">
+    <label for="hero-name">俠士姓名：</label>
+    <input id="hero-name" type="text" maxlength="8" value="沈孤鴻" autocomplete="off">
+    <button id="start-button" type="button">開始遊戲</button>
+    <button id="load-button" type="button">讀取存檔</button>
+    <input id="load-file" type="file" accept="application/json" style="display:none">
+  </div>
+  <div id="key-guide">方向鍵／WASD：移動　Enter／空白鍵：交談、確認　I：行囊　J：事略　C：人物　F：存檔　Esc：返回</div>
+  <div id="machine-footer">太康七年・秋　　原生程序式程式　　無外部套件、無外部素材</div>
+</div>
+<script src="game.js"></script>
 </body>
 </html>
