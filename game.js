@@ -65,7 +65,7 @@ function blueFrame(x,y,w,h) {
  drawLine(x+w-10,y+10,x+w-10,y+h-10,"#5b452d",1);drawLine(x+10,y+h-10,x+w-10,y+h-10,"#5b452d",1);
 }
 function loadAssets() {
- var list=["town","forest","cave","battle","sprites","portraits"],i,name,im,done=0;
+ var list=["town","forest","cave","battle"],i,name,im,done=0;
  for(i=0;i<list.length;i++) {
   name=list[i];im=new Image();assets[name]=im;
   im.onload=function(){done++;if(done===list.length){assetsReady=true;draw();}};
@@ -74,15 +74,12 @@ function loadAssets() {
  }
 }
 function sprite(kind,x,y,scale,dir,frameNo) {
- if(!assetsReady||!img("sprites")||!img("sprites").complete)return;
- var col=charIndex[kind]||0,row=dirIndex[dir]||0,frame=frameNo||0;
- var sx=(col*2+frame)*32,sy=row*44;
- ctx.drawImage(img("sprites"),sx,sy,32,44,x-16*scale,y-39*scale,32*scale,44*scale);
+ if(!window.TaiKangPixelArt)return;
+ window.TaiKangPixelArt.drawSprite(ctx,kind,x,y,scale,dir,frameNo);
 }
 function portrait(kind,x,y,w,h) {
- if(!img("portraits")||!img("portraits").complete)return;
- var n=portraitIndex[kind]||0,sx=(n%3)*80,sy=Math.floor(n/3)*80;
- ctx.drawImage(img("portraits"),sx,sy,80,80,x,y,w,h);
+ if(!window.TaiKangPixelArt)return;
+ window.TaiKangPixelArt.drawPortrait(ctx,kind,x,y,w,h);
 }
 function background(name) {
  var im=img(name);
