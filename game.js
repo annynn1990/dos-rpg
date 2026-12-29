@@ -267,7 +267,7 @@ function deadEnemies(){var i;for(i=0;i<battle.enemies.length;i++)if(battle.enemi
 function victory(){
  var i,exp=0,gold=0,kind=battle.kind;
  for(i=0;i<battle.enemies.length;i++){exp+=battle.enemies[i].exp;gold+=battle.enemies[i].gold;}
- game.exp+=exp;game.gold+=gold;levelUp();note("擊退敵人，獲得經驗 "+exp、+"。");
+ game.exp+=exp;game.gold+=gold;levelUp();note("擊退敵人，獲得經驗 "+exp+"。");
  if(kind==="boss"){game.flags.bossDefeated=true;completeQuest("forest");}
  if(kind==="guardian"){game.flags.guardianDefeated=true;completeQuest("box");note("尋回古銅匣，第一回・江湖舊夢完。");}
  battle=null;mode="field";setMessage("戰鬥勝利！獲得經驗 "+exp+"、銀兩 "+gold+"。");
