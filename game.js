@@ -818,6 +818,11 @@ function drawPanel() {
   } else if(panelName==="items") {
     title="物品";
     rows=["金創藥　×"+countItem("金創藥")+"　恢復 40 點氣血。","回元散　×"+countItem("回元散")+"　恢復 30 點靈力。","按 Esc 返回。"];
+  } else if(panelName==="quests") {
+    title="江湖事略";
+    if(quests.length===0) rows=["尚未接獲江湖委託。"];
+    for(i=0;i<quests.length;i++) rows.push((quests[i].done?"【已畢】 ":"【待辦】 ")+quests[i].title+"："+quests[i].desc);
+    rows.push("按 Esc 返回。");
   } else {
     title="人物狀態";
     for(i=0;i<party.length;i++) rows.push(party[i].name+"　"+party[i].role+"　攻 "+party[i].atk+"　防 "+party[i].def);
@@ -1149,5 +1154,11 @@ startButton.onclick=function(){startGame();};
 loadButton.onclick=function(){loadFile.click();};
 loadFile.onchange=function(){if(loadFile.files&&loadFile.files[0])loadGame(loadFile.files[0]);loadFile.value="";};
 document.addEventListener("keydown",keyDown,false);
+window.setInterval(function() {
+  if(messageTicks>0) {
+    messageTicks--;
+    if(mode!=="title") draw();
+  }
+},60);
 draw();
 })();
