@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 320 175" shape-rendering="crispEdges">
+<rect width="320" height="175" fill="#242a2b"/>
+<path d="M0 0H320V175H0Z" fill="#303637"/>
+<g fill="#4a514d" stroke="#1c2423" stroke-width="2">
+ <path d="M0 0H52L40 24 19 31 0 23Z"/><path d="M59 0H123L108 22 72 29 44 20Z"/>
+ <path d="M130 0H193L184 26 148 34 116 24Z"/><path d="M206 0H269L254 23 222 31 191 20Z"/><path d="M275 0H320V31L300 37 264 19Z"/>
+ <path d="M0 34L29 24 60 44 49 67 16 64 0 55Z"/><path d="M80 34L117 24 143 45 130 67 91 65 70 52Z"/>
+ <path d="M158 38L194 25 219 49 206 71 171 71 147 56Z"/><path d="M232 39L271 25 298 47 289 73 250 69 222 55Z"/>
+ <path d="M0 82L33 70 60 92 49 116 13 117 0 105Z"/><path d="M72 84L113 70 140 96 125 119 86 118 63 101Z"/>
+ <path d="M158 81L194 68 221 91 210 117 172 120 147 101Z"/><path d="M236 82L278 70 308 93 295 118 258 117 226 101Z"/>
+ <path d="M0 132L40 119 67 142 54 175H0Z"/><path d="M79 132L119 120 144 142 135 175H88Z"/>
+ <path d="M163 133L203 120 230 144 215 175H171Z"/><path d="M247 130L291 118 320 141V175H260Z"/>
+</g>
+<g fill="#777567"><path d="M7 14l13-8 12 7-12 8Z"/><path d="M86 44l16-9 15 7-14 11Z"/><path d="M175 12l15-8 13 8-15 8Z"/><path d="M254 58l14-8 15 8-12 9Z"/><path d="M36 101l14-9 15 9-14 7Z"/><path d="M194 97l15-9 14 10-14 8Z"/></g>
+<!-- stone floor -->
+<path d="M0 139L55 119 104 126 156 117 207 129 267 115 320 128V175H0Z" fill="#777260"/>
+<path d="M0 150L58 132 113 139 168 130 222 143 274 128 320 138" stroke="#c0b394" stroke-width="2" fill="none"/>
+<g stroke="#4b4a3f"><path d="M20 151l19-7M63 164l15-6M111 148l18-6M168 163l21-8M228 151l16-6M279 164l18-7"/></g>
+<!-- carved pillars -->
+<path d="M39 39H65V139H39Z" fill="#5d513e" stroke="#1c1712" stroke-width="2"/>
+<path d="M34 32H70V42H34Z" fill="#9c8964" stroke="#201910" stroke-width="2"/>
+<path d="M43 49H61V56H43ZM43 71H61V78H43ZM43 97H61V104H43Z" fill="#8b7b5b"/>
+<path d="M251 25H276V137H251Z" fill="#60543f" stroke="#1b1712" stroke-width="2"/>
+<path d="M246 18H281V28H246Z" fill="#a28d68" stroke="#201910" stroke-width="2"/>
+<path d="M256 40H271V48H256ZM256 66H271V74H256ZM256 96H271V104H256Z" fill="#958362"/>
+<!-- ancient stone tablet -->
+<path d="M141 39H181V102H141Z" fill="#40372a" stroke="#c4a16a" stroke-width="2"/>
+<path d="M146 44H176V97H146Z" fill="#716044" stroke="#302417"/>
+<g stroke="#d2b87e" stroke-width="2" fill="none"><path d="M152 52l6 4-5 6M167 52l-6 7 6 4M152 73h17M151 84l7-5 8 6"/></g>
+<!-- torch brackets and flames -->
+<g><path d="M94 112V138" stroke="#694a2c" stroke-width="4"/><path d="M87 113H101L104 119H84Z" fill="#a57b44"/><path d="M89 110L92 94 99 106 96 112Z" fill="#dd8036"/><path d="M93 108L95 98 98 108Z" fill="#f5d17a"/>
+<path d="M219 110V138" stroke="#694a2c" stroke-width="4"/><path d="M212 111H226L229 117H209Z" fill="#a57b44"/><path d="M214 108L217 92 224 104 221 110Z" fill="#dd8036"/><path d="M218 106L220 96 223 106Z" fill="#f5d17a"/></g>
+</svg>

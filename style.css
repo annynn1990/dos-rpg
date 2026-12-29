@@ -1,10 +1,10 @@
-html,body{margin:0;padding:0;background:#050505;color:#d8c99c;font-family:"新細明體","PMingLiU","MingLiU",serif}
-body{padding:20px 8px}
+html,body{margin:0;padding:0;background:#060606;color:#d9c99e;font-family:"新細明體","PMingLiU","MingLiU",serif}
+body{padding:18px 8px}
 #dos-machine{width:660px;max-width:100%;margin:0 auto;padding:8px;background:#17130d;border:5px ridge #82704b;box-shadow:0 0 0 3px #050505}
 #machine-heading{height:25px;line-height:25px;padding:0 9px;background:#211b12;color:#d7c18d;border:1px solid #766343;font-family:"Courier New",monospace;font-size:11px;letter-spacing:1px}
 #machine-heading span{float:right;color:#9f987c}
 #screen-frame{margin-top:7px;padding:4px;background:#000;border:3px ridge #8b7851}
-#screen{display:block;width:100%;height:auto;background:#000;image-rendering:pixelated;image-rendering:crisp-edges}
+#screen{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#000;image-rendering:pixelated;image-rendering:crisp-edges}
 #entry-line{margin-top:8px;padding:7px 8px;background:#211b12;border:1px solid #766343;color:#d7c18d;font-size:14px}
 #hero-name{width:110px;padding:4px 5px;background:#080808;border:1px solid #a08a5e;color:#e6d8ad;font-family:"新細明體","PMingLiU",serif;font-size:14px}
 button{padding:5px 12px;margin-left:5px;background:#c4b48a;border:2px outset #e1d5b4;color:#241b11;font-family:"新細明體","PMingLiU",serif;font-size:13px;cursor:pointer}

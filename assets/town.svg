@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 320 175" shape-rendering="crispEdges">
+<defs>
+ <pattern id="pave" width="18" height="12" patternUnits="userSpaceOnUse">
+  <rect width="18" height="12" fill="#a79b80"/><path d="M0 1H7M9 0H17M4 6H13M14 10H18M0 11H3" stroke="#d1c2a0" stroke-width="1"/>
+  <path d="M7 1V5M15 6V10M2 7V10" stroke="#716b5c" stroke-width="1"/>
+ </pattern>
+ <pattern id="roof" width="12" height="8" patternUnits="userSpaceOnUse">
+  <rect width="12" height="8" fill="#343b4b"/><path d="M0 1H12M0 5H12M4 1V5M10 5V8" stroke="#737b89" stroke-width="1"/>
+  <path d="M1 3H3M7 7H9" stroke="#202735" stroke-width="1"/>
+ </pattern>
+ <pattern id="water" width="20" height="12" patternUnits="userSpaceOnUse">
+  <rect width="20" height="12" fill="#397083"/><path d="M1 3H9M12 8H19M7 11H14" stroke="#82aaa7" stroke-width="1"/><path d="M12 2H17" stroke="#244d61" stroke-width="1"/>
+ </pattern>
+</defs>
+<rect width="320" height="175" fill="#91a9a9"/>
+<path d="M0 80L28 39 48 61 83 21 110 62 139 35 177 73 209 27 245 69 279 26 320 63V111H0Z" fill="#647d73"/>
+<path d="M0 91L29 59 54 78 86 44 114 79 143 55 177 89 211 51 248 88 282 51 320 85V121H0Z" fill="#7e9184"/>
+<path d="M0 103L42 79 70 98 106 73 145 102 177 76 220 108 260 78 320 103V137H0Z" fill="#526e5b"/>
+<path d="M0 115H320V175H0Z" fill="#6b7958"/>
+<!-- distant roofs -->
+<g stroke="#20180f" stroke-width="1">
+ <path d="M171 56L193 42 216 54 193 68Z" fill="url(#roof)"/>
+ <path d="M180 56V72H206V56" fill="#8e6a46"/>
+ <path d="M187 63H199V72H187Z" fill="#39281c"/>
+</g>
+<!-- river and rocky bank -->
+<path d="M0 67L20 76 44 94 65 116 72 138 55 158 35 175H0Z" fill="url(#water)"/>
+<path d="M0 77L19 85 41 102 59 124 63 141 49 160 32 175" fill="none" stroke="#9fc1b3" stroke-width="2"/>
+<path d="M0 66L22 74 45 92 66 115 76 136 67 147 57 128 41 107 18 89 0 82" fill="#958d79" stroke="#4d5148" stroke-width="1"/>
+<path d="M0 72L21 80 44 98 63 120 71 135" fill="none" stroke="#d0c4a5" stroke-width="2"/>
+<g fill="#c1b395"><path d="M8 77h5v3H8zM27 87h6v3h-6zM43 103h5v3h-5zM55 119h5v3h-5zM62 137h5v3h-5z"/></g>
+<!-- courtyard -->
+<path d="M52 85L194 50 320 91V175H55L42 137Z" fill="url(#pave)"/>
+<path d="M52 85L194 50 320 91" fill="none" stroke="#d2c39e" stroke-width="2"/>
+<!-- far wall -->
+<path d="M0 98L42 89 64 103 64 117 40 105 0 115Z" fill="#76654b"/>
+<path d="M2 97L42 87 65 101" fill="none" stroke="#c5b38d" stroke-width="2"/>
+<!-- inn -->
+<g stroke="#23180f" stroke-width="1">
+ <path d="M73 81L113 59 160 78 119 105Z" fill="#5a4028"/>
+ <path d="M79 65L119 83 119 119 79 99Z" fill="#986b43"/>
+ <path d="M119 83L160 62 160 99 119 119Z" fill="#704b31"/>
+ <path d="M70 64L111 37 166 61 119 89Z" fill="url(#roof)"/>
+ <path d="M70 64L119 89 119 96 70 71Z" fill="#202735"/>
+ <path d="M119 89L166 61V69L119 96Z" fill="#272f3e"/>
+ <path d="M70 64L111 37 166 61" fill="none" stroke="#aab0b2" stroke-width="2"/>
+ <path d="M77 61L119 85M85 55L127 82M94 49L136 77M103 43L145 72M114 40L155 66" fill="none" stroke="#6e7788" stroke-width="1"/>
+ <path d="M124 85L162 65M124 91L162 72M124 97L157 80" fill="none" stroke="#7c8390" stroke-width="1"/>
+ <path d="M83 80H89V96H83Z" fill="#3b2b20" stroke="#c49b65"/>
+ <path d="M85 82H88V93H85Z" fill="#789aa0" stroke="none"/>
+ <path d="M105 95H116V118H105Z" fill="#39251a" stroke="#caa16c"/>
+ <path d="M108 98H114V116H108Z" fill="#704a2c" stroke="none"/>
+ <path d="M122 94L151 79V95L122 110Z" fill="#b0834d"/>
+ <path d="M126 96L130 94V113L126 115ZM139 89L143 87V107L139 109Z" fill="#d0ad72" stroke="none"/>
+ <path d="M91 77H107V87H91Z" fill="#3d291b" stroke="#d5b172"/>
+ <path d="M99 77V71" stroke="#d5b172"/>
+</g>
+<!-- Escort bureau -->
+<g stroke="#20180f" stroke-width="1">
+ <path d="M190 66L239 40 297 63 249 93Z" fill="#44362b"/>
+ <path d="M201 58L246 37 295 58 249 84Z" fill="url(#roof)"/>
+ <path d="M201 58L249 84V92L201 66Z" fill="#202735"/>
+ <path d="M249 84L295 58V66L249 92Z" fill="#262d3b"/>
+ <path d="M201 58L246 37 295 58" fill="none" stroke="#a6aab0" stroke-width="2"/>
+ <path d="M208 55L249 78M216 51L256 74M225 47L265 70M234 43L274 66M245 39L285 61" fill="none" stroke="#737c8b"/>
+ <path d="M254 81L292 60M254 87L292 68M254 93L288 75" fill="none" stroke="#737c8b"/>
+ <path d="M204 65L249 88V126L204 103Z" fill="#9e774b"/>
+ <path d="M249 88L291 67V106L249 126Z" fill="#765538"/>
+ <path d="M204 65L249 88L249 94L204 71Z" fill="#d1a36a"/>
+ <path d="M228 96L241 90V122L228 128Z" fill="#3c2619" stroke="#d1a46b"/>
+ <path d="M231 99L238 96V121L231 124Z" fill="#765137" stroke="none"/>
+ <path d="M211 78L220 73V91L211 96Z" fill="#3f2d20" stroke="#caa56e"/>
+ <path d="M213 80L218 77V89L213 92Z" fill="#7ca0a3" stroke="none"/>
+ <path d="M259 84L274 76V96L259 103Z" fill="#3c291c" stroke="#d0a66b"/>
+ <path d="M262 86L270 82V96L262 100Z" fill="#73959c" stroke="none"/>
+ <path d="M203 65V120M249 88V128M289 68V105" stroke="#4c2d1b" stroke-width="3"/>
+ <path d="M205 66V117M251 89V124M291 69V103" stroke="#d3a36b" stroke-width="1"/>
+</g>
+<!-- signboard -->
+<path d="M274 80V54H288V78Z" fill="#342319" stroke="#cba66a" stroke-width="2"/>
+<path d="M281 54V45" stroke="#cba66a" stroke-width="2"/>
+<path d="M276 59H286M276 65H286M276 71H286" stroke="#d8ba7c"/>
+<!-- shop awning -->
+<path d="M151 97L179 82 210 97 182 114Z" fill="#d1a36b" stroke="#4a301f"/>
+<path d="M151 97L182 114V124L151 108Z" fill="#8c5a36" stroke="#4a301f"/>
+<path d="M182 114L210 97V108L182 124Z" fill="#69452d" stroke="#4a301f"/>
+<path d="M155 99L178 87 204 99" fill="none" stroke="#efcf91" stroke-width="2"/>
+<path d="M161 103V116M173 97V122M186 104V121M198 98V114" stroke="#4e351f"/>
+<!-- bridge over river -->
+<path d="M15 128L48 108 86 129 54 150Z" fill="#655d50" stroke="#342f27"/>
+<path d="M15 124L48 104 86 125 54 146Z" fill="#b2a58b" stroke="#49463d" stroke-width="2"/>
+<path d="M17 124L49 108 83 126" fill="none" stroke="#e2d4b6" stroke-width="2"/>
+<path d="M22 120L54 139M30 115L62 135M40 109L72 130" stroke="#807561"/>
+<path d="M20 115L48 98 80 115" fill="none" stroke="#8b7a5c" stroke-width="2"/>
+<path d="M22 115V123M38 105V116M57 105V116M76 114V124" stroke="#b2a17d" stroke-width="2"/>
+<!-- trees -->
+<g>
+ <path d="M30 117V145H37V117Z" fill="#68472b"/>
+ <path d="M8 113L12 89 23 79 34 74 47 83 55 99 49 116 36 124 19 121Z" fill="#963f2b"/>
+ <path d="M15 95L22 81 35 78 46 87 40 99 28 104Z" fill="#bd5e32"/>
+ <path d="M31 80L38 72 47 80 45 91 35 94Z" fill="#d07839"/>
+ <path d="M14 110L23 101 33 108 27 120Z" fill="#793a2b"/>
+ <path d="M44 102L51 96 56 107 48 115Z" fill="#cd7840"/>
+ <path d="M290 143V168H295V143Z" fill="#64452a"/>
+ <path d="M268 142L270 122 281 112 298 111 312 123 317 142 306 154 282 153Z" fill="#315b39"/>
+ <path d="M277 126L282 112 296 114 305 123 296 136 280 138Z" fill="#497444"/>
+ <path d="M289 112L296 102 305 111 300 122Z" fill="#5b8047"/>
+ <path d="M275 142L285 132 292 143 284 151Z" fill="#274c34"/>
+ <path d="M301 136L310 128 317 140 307 148Z" fill="#42683c"/>
+</g>
+<!-- lantern, barrels, flower pots -->
+<path d="M181 78V105" stroke="#694628" stroke-width="2"/>
+<path d="M177 79H186V90H177Z" fill="#a93c28" stroke="#2d1c14"/>
+<path d="M179 81H184V87H179Z" fill="#e5b46d"/>
+<path d="M163 133H174V145H163Z" fill="#765033" stroke="#302219"/>
+<path d="M166 135H171V141H166Z" fill="#b28a59"/>
+<path d="M188 130H199V142H188Z" fill="#704b30" stroke="#302219"/>
+<path d="M190 132H197V134H190Z" fill="#c39a62"/>
+<!-- little stones and leaf pixels -->
+<g fill="#d0c19e"><rect x="93" y="144" width="3" height="2"/><rect x="105" y="152" width="2" height="2"/><rect x="237" y="148" width="3" height="2"/><rect x="270" y="132" width="2" height="2"/></g>
+<g fill="#c26b39"><rect x="45" y="141" width="3" height="2"/><rect x="33" y="155" width="3" height="2"/><rect x="51" y="163" width="3" height="2"/><rect x="272" y="159" width="3" height="2"/></g>
+</svg>
