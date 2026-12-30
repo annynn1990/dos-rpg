@@ -3,25 +3,87 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="太康年間：DOS 年代中國武俠 RPG，等角像素場景、人物精靈與回合制戰鬥。">
+<meta name="description" content="太康年間：DOS 年代中國武俠 RPG，復古像素場景與回合制戰鬥。">
+<meta name="theme-color" content="#111816">
 <title>太康年間｜江湖舊夢</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="dos-machine">
-  <div id="machine-heading">太康年間　DOS ROLE PLAYING GAME <span>VGA 640 × 480</span></div>
-  <div id="screen-frame">
-    <canvas id="screen" width="640" height="480" aria-label="太康年間遊戲畫面">您的瀏覽器不支援 Canvas。</canvas>
-  </div>
-  <div id="entry-line">
-    <label for="hero-name">俠士姓名：</label>
+<div class="game-shell">
+  <header class="topbar">
+    <div class="brand"><strong>太康年間</strong><span>TAIKANG CHRONICLES / DOS RPG</span></div>
+    <div class="location"><b>江湖舊夢</b><small>太康七年・秋</small></div>
+    <div class="session"><i></i>單機冒險・本機存檔</div>
+  </header>
+
+  <main class="game-layout">
+    <aside class="side-panel character-panel">
+      <div class="section-title">人物狀態</div>
+      <div class="identity">
+        <div class="portrait" aria-hidden="true"><span>俠</span></div>
+        <div><h2>沈孤鴻</h2><p>Lv.1 人族劍客</p><small>江湖行者</small></div>
+      </div>
+      <div class="stats-heading">生命、靈力與修為</div>
+      <div class="meter"><div><b>生命</b><span>108 / 108</span></div><i><em class="hp"></em></i></div>
+      <div class="meter"><div><b>靈力</b><span>48 / 48</span></div><i><em class="mp"></em></i></div>
+      <div class="meter"><div><b>體力</b><span>62 / 62</span></div><i><em class="sp"></em></i></div>
+      <div class="rule"></div>
+      <div class="section-subtitle">基本屬性</div>
+      <dl class="attributes"><div><dt>攻擊</dt><dd>17</dd></div><div><dt>防禦</dt><dd>7</dd></div><div><dt>身法</dt><dd>12</dd></div><div><dt>悟性</dt><dd>15</dd></div><div><dt>銀兩</dt><dd>35</dd></div></dl>
+      <div class="panel-foot">狀態詳情　[ C ]</div>
+    </aside>
+
+    <section class="world-panel">
+      <div class="world-heading"><b>太康城・南街</b><span>午後微風　／　秋</span></div>
+      <div class="screen-wrap">
+        <canvas id="screen" width="640" height="480" aria-label="太康年間遊戲畫面">您的瀏覽器不支援 Canvas。</canvas>
+      </div>
+      <div class="screen-caption"><span>VGA 640 × 480</span><span>方向鍵／WASD 移動　・　Enter 交談</span></div>
+    </section>
+
+    <aside class="side-panel quest-panel">
+      <div class="section-title">區域情報</div>
+      <div class="map-card">
+        <div class="map-art"><span class="map-road"></span><span class="map-river"></span><i></i></div>
+        <div class="map-caption"><b>太康城</b><span>北境・南街</span></div>
+      </div>
+      <div class="rule"></div>
+      <div class="section-title">江湖事略</div>
+      <div class="quest-type">主線任務</div>
+      <h3>追查失蹤鏢隊</h3>
+      <p class="quest-copy">振遠鏢局押送古匣出城，至今未歸。先向城中人物打聽消息。</p>
+      <div class="quest-progress"><i></i></div>
+      <small class="progress-copy">線索尚待收集</small>
+      <div class="rule"></div>
+      <div class="quest-type secondary">行囊提醒</div>
+      <p class="quest-copy">金創藥 × 3<br>回元散 × 2</p>
+      <div class="panel-foot">事略簿　[ J ]</div>
+    </aside>
+  </main>
+
+  <section class="bottom-panel">
+    <div class="party-block"><div class="section-title">同行隊伍</div><b>沈孤鴻・柳青・秦牧</b><small>三人同行，江湖路遠</small></div>
+    <div class="hotkeys">
+      <div class="hotkey"><kbd>1</kbd><b>劍</b><span>普攻</span></div>
+      <div class="hotkey"><kbd>2</kbd><b>氣</b><span>破風劍</span></div>
+      <div class="hotkey"><kbd>3</kbd><b>術</b><span>仙術</span></div>
+      <div class="hotkey"><kbd>4</kbd><b>藥</b><span>物品</span></div>
+      <div class="hotkey"><kbd>I</kbd><b>囊</b><span>行囊</span></div>
+      <div class="hotkey"><kbd>J</kbd><b>卷</b><span>事略</span></div>
+    </div>
+    <div class="log-block"><div class="section-title">冒險紀錄</div><p>太康七年秋，你與同伴來到太康城。</p><small>系統：江湖舊夢・第一回</small></div>
+  </section>
+
+  <section class="entry-panel">
+    <label for="hero-name">俠士姓名</label>
     <input id="hero-name" type="text" maxlength="8" value="沈孤鴻" autocomplete="off">
     <button id="start-button" type="button">開始遊戲</button>
     <button id="load-button" type="button">讀取存檔</button>
-    <input id="load-file" type="file" accept="application/json" style="display:none">
-  </div>
-  <div id="key-guide">方向鍵／WASD：移動　Enter／空白鍵：交談、確認　1-4：指令　J：事略　F：存檔　Esc：返回</div>
-  <div id="machine-footer">太康七年・秋　　原創像素素材　　程序式 JavaScript　　無外部套件</div>
+    <input id="load-file" type="file" accept="application/json" hidden>
+    <span class="entry-hint">存檔採 JSON 匯出／匯入，不使用瀏覽器本機儲存。</span>
+  </section>
+
+  <footer>原創武俠故事　・　像素場景　・　回合制戰鬥　・　無外部套件</footer>
 </div>
 <script src="pixel-art.js"></script>
 <script src="game.js"></script>
