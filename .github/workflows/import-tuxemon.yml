@@ -1,0 +1,50 @@
+name: Import Tuxemon into DOS RPG
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/import-tuxemon.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-tuxemon
+  cancel-in-progress: false
+
+jobs:
+  vendor-tuxemon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout DOS RPG
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Clone upstream Tuxemon
+        run: |
+          git clone --depth 1 --branch development https://github.com/Tuxemon/Tuxemon.git /tmp/Tuxemon
+
+      - name: Copy the complete Tuxemon project
+        run: |
+          rm -rf tuxemon
+          mkdir -p tuxemon
+          cp -a /tmp/Tuxemon/. tuxemon/
+          rm -rf tuxemon/.git
+
+      - name: Commit the vendored project
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all tuxemon/
+          if git diff --cached --quiet; then
+            echo "Tuxemon is already up to date."
+          else
+            git commit -m "Vendor Tuxemon source into tuxemon/"
+            git push origin HEAD:main
+          fi
