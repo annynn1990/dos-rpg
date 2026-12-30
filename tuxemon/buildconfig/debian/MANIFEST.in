@@ -1,0 +1,5 @@
+include README.md
+include CONTRIBUTORS.md
+include ATTRIBUTIONS.md
+include LICENSE
+recursive-include mods/tuxemon *

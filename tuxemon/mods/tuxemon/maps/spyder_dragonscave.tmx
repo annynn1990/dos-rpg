@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="20" height="40" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="120">
+ <properties>
+  <property name="edges" value="clamped"/>
+  <property name="inside" type="bool" value="true"/>
+  <property name="map_type" value="dungeon"/>
+  <property name="scenario" value="spyder"/>
+  <property name="slug" value="dragonscave"/>
+ </properties>
+ <tileset firstgid="1" source="../gfx/tilesets/core_city_and_country.tsx"/>
+ <tileset firstgid="1441" source="../gfx/tilesets/core_outdoor.tsx"/>
+ <layer id="1" name="Tile Layer 1" width="20" height="40">
+  <data encoding="base64" compression="zlib">
+   eAFbwMvAsGAUj4bBaBoYTQOjaWA0DYymgdE0MJoGRtPAaBoYTQMUpoGjQP0wjKuPAQDZOR0u
+  </data>
+ </layer>
+ <layer id="2" name="Tile Layer 2" width="20" height="40">
+  <data encoding="base64" compression="zlib">
+   eAFjYBhc4AUj5e5pYKfcDGQTqG3eG6D7FkPxEiq7Fdndo+zREBgNgZEZAiuYGRgaoXglkCYVIOsHmTMUgCXfUHDlqBsHIgRG08ZAhPrgttNqtLwY8AgCAGyDClY=
+  </data>
+ </layer>
+ <layer id="3" name="Tile Layer 3" width="20" height="40">
+  <data encoding="base64" compression="zlib">
+   eAFjYBgYsIKZgaERCwa5BiS+EoiJBSCzyAXY3NFEgXnkumNUHyIEGoDhjy1t4BMjJb0gbBp+LGzpGV+4geRG0/vwSwejPhoNAXqFAK7yerRMplcMDH97kNMYofoKVgcSUjf8Q23w+xAATk0eoQ==
+  </data>
+ </layer>
+ <layer id="7" name="Tile Layer 4" width="20" height="40">
+  <data encoding="base64" compression="zlib">
+   eAHt0DEBAAAAwqD1T20LL4hAYcCAAQMGDBgwYMCAgc/AAAyAAAE=
+  </data>
+ </layer>
+ <layer id="4" name="Above Player" width="20" height="40">
+  <data encoding="base64" compression="zlib">
+   eAHFlAFOAzEMBE/iQ8BrKK8BXgO/aX+ER7C61crJpaUSkdKkcTxeO8mdHrbt9A99W2irukB9VA6z9jLIceYzs414rxXnsfqT9eeaH7UZL23n4h0x00e1RF9ng+mac34puxg+jni+55o5vFtalxNx7807qlPWjf+c1UjfNbXR3lnNb6kdPiN9xMr73OWYa5fyk14fZ9p93+r8nrzP0sx35K3610D/qi6xdB5/YSYLJmcyqjEas7luauatY7mduX9fM5fk5V3q9CfffXhj+r512hQPm+6d9ovrPHKXT65LW8ZZ1eA8sdDg66o9TPR25yZ9btNaahNvNuKbGsTL9RlHtuR5rqp5N8o/x+R5vTsOa3nvnJk8bMp3xBsxlVvGW9HYMaWjO8dVpp8ZvI6leng8vQ9GfyPJ8/9wqMH7b+ftd/EUh5zdn3X/r3qyj9ax8rzc3+P8EPbfjrVb99kqz/epDv7tg5gxz5Wv13aPelwHzsXfvM6wY2Zcr0vaxPERpt+HjKuYKyznzuZ5F3LvN9Vc4nM=
+  </data>
+ </layer>
+ <objectgroup color="#ff0000" id="5" name="Collisions">
+  <object id="6" type="collision" x="48" y="64" width="16" height="208"/>
+  <object id="7" type="collision" x="64" y="176" width="208" height="32"/>
+  <object id="9" type="collision" x="96" y="224" width="208" height="48"/>
+  <object id="10" type="collision" x="0" y="304" width="16" height="288"/>
+  <object id="12" type="collision" x="32" y="272" width="16" height="16"/>
+  <object id="13" type="collision" x="16" y="288" width="16" height="16"/>
+  <object id="14" type="collision" x="16" y="352" width="16" height="128"/>
+  <object id="15" type="collision" x="16" y="592" width="16" height="16"/>
+  <object id="16" type="collision" x="32" y="608" width="16" height="16"/>
+  <object id="17" type="collision" x="48" y="624" width="144" height="16"/>
+  <object id="18" type="collision" x="224" y="624" width="96" height="16"/>
+  <object id="19" type="collision" x="240" y="608" width="80" height="16"/>
+  <object id="20" type="collision" x="256" y="592" width="64" height="16"/>
+  <object id="21" type="collision" x="288" y="576" width="32" height="16"/>
+  <object id="22" type="collision" x="304" y="32" width="16" height="544"/>
+  <object id="23" type="collision" x="112" y="272" width="192" height="16"/>
+  <object id="24" type="collision" x="128" y="288" width="176" height="16"/>
+  <object id="25" type="collision" x="112" y="304" width="112" height="16"/>
+  <object id="26" type="collision" x="96" y="320" width="48" height="48"/>
+  <object id="27" type="collision" x="144" y="320" width="16" height="16"/>
+  <object id="28" type="collision" x="80" y="352" width="32" height="80"/>
+  <object id="29" type="collision" x="112" y="368" width="16" height="16"/>
+  <object id="30" type="collision" x="64" y="400" width="32" height="80"/>
+  <object id="31" type="collision" x="48" y="512" width="32" height="48"/>
+  <object id="32" type="collision" x="96" y="448" width="16" height="80"/>
+  <object id="33" type="collision" x="112" y="480" width="16" height="48"/>
+  <object id="34" type="collision" x="128" y="496" width="16" height="32"/>
+  <object id="35" type="collision" x="64" y="496" width="32" height="48"/>
+  <object id="36" type="collision" x="80" y="480" width="16" height="16"/>
+  <object id="40" type="collision" x="288" y="304" width="16" height="16"/>
+  <object id="41" type="collision" x="160" y="400" width="144" height="32"/>
+  <object id="42" type="collision" x="176" y="384" width="128" height="16"/>
+  <object id="43" type="collision" x="176" y="368" width="64" height="16"/>
+  <object id="44" type="collision" x="192" y="352" width="32" height="16"/>
+  <object id="45" type="collision" x="288" y="368" width="16" height="16"/>
+  <object id="46" type="collision" x="256" y="432" width="48" height="16"/>
+  <object id="47" type="collision" x="272" y="448" width="32" height="16"/>
+  <object id="48" type="collision" x="288" y="464" width="16" height="16"/>
+  <object id="49" type="collision" x="128" y="608" width="48" height="16"/>
+  <object id="50" type="collision" x="144" y="560" width="32" height="48"/>
+  <object id="51" type="collision" x="192" y="512" width="48" height="48"/>
+  <object id="52" type="collision" x="176" y="528" width="32" height="48"/>
+  <object id="53" type="collision" x="160" y="544" width="32" height="48"/>
+  <object id="84" type="collision" x="160" y="16" width="96" height="16"/>
+  <object id="85" type="collision" x="256" y="0" width="16" height="16"/>
+  <object id="86" type="collision" x="272" y="16" width="32" height="16"/>
+  <object id="115" type="collision" x="64" y="32" width="80" height="32"/>
+  <object id="116" type="collision" x="96" y="80" width="48" height="64"/>
+  <object id="117" type="collision" x="160" y="112" width="144" height="32"/>
+  <object id="118" type="collision" x="144" y="96" width="16" height="48"/>
+  <object id="119" type="collision" x="144" y="32" width="16" height="16"/>
+ </objectgroup>
+ <objectgroup color="#ffff00" id="6" name="Events">
+  <object id="56" name="Teleport to Sea Route" type="event" x="192" y="624" width="32" height="16">
+   <properties>
+    <property name="act1" value="transition_teleport player,spyder_routec.tmx,12,24,0.3"/>
+    <property name="act2" value="char_face player,down"/>
+    <property name="cond1" value="is char_at player"/>
+    <property name="cond2" value="is char_facing player,down"/>
+   </properties>
+  </object>
+  <object id="61" name="Create Tomas" type="event" x="288" y="528" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_tomas,18,33"/>
+    <property name="act2" value="char_face spyder_dragonscave_tomas,left"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_tomas"/>
+   </properties>
+  </object>
+  <object id="62" name="Talk Tomas" type="event" x="288" y="512" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_tomas,pre_battle"/>
+    <property name="act2" value="add_monster allagon,40,spyder_dragonscave_tomas,5,10"/>
+    <property name="act3" value="start_battle player,spyder_dragonscave_tomas"/>
+    <property name="act4" value="char_talk spyder_dragonscave_tomas,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_tomas"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_tomas"/>
+   </properties>
+  </object>
+  <object id="63" name="Create Lessa" type="event" x="256" y="320" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_lessa,16,19"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_lessa"/>
+   </properties>
+  </object>
+  <object id="64" name="Talk Lessa" type="event" x="256" y="304" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_lessa,pre_battle"/>
+    <property name="act2" value="add_monster allagon,42,spyder_dragonscave_lessa,5,10"/>
+    <property name="act3" value="start_battle player,spyder_dragonscave_lessa"/>
+    <property name="act4" value="char_talk spyder_dragonscave_lessa,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_lessa"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_lessa"/>
+   </properties>
+  </object>
+  <object id="65" name="Create Cailin" type="event" x="112" y="416" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_cailin,7,26"/>
+    <property name="act2" value="char_face spyder_dragonscave_cailin,right"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_cailin"/>
+   </properties>
+  </object>
+  <object id="66" name="Talk Cailin" type="event" x="112" y="432" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_cailin,pre_battle"/>
+    <property name="act2" value="add_monster dragarbor,41,spyder_dragonscave_cailin,5,10"/>
+    <property name="act3" value="start_battle player,spyder_dragonscave_cailin"/>
+    <property name="act4" value="char_talk spyder_dragonscave_cailin,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_cailin"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_cailin"/>
+   </properties>
+  </object>
+  <object id="67" name="Create Griffin" type="event" x="112" y="608" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_griffin,7,38"/>
+    <property name="act2" value="char_face spyder_dragonscave_griffin,up"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_griffin"/>
+   </properties>
+  </object>
+  <object id="68" name="Talk Griffin" type="event" x="96" y="608" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_griffin,pre_battle"/>
+    <property name="act2" value="add_monster bigfin,40,spyder_dragonscave_griffin,5,10"/>
+    <property name="act3" value="start_battle player,spyder_dragonscave_griffin"/>
+    <property name="act4" value="char_talk spyder_dragonscave_griffin,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_griffin"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_griffin"/>
+   </properties>
+  </object>
+  <object id="69" name="Create Daenny" type="event" x="192" y="496" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_daenny,12,31"/>
+    <property name="act2" value="char_face spyder_dragonscave_daenny,up"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_daenny"/>
+   </properties>
+  </object>
+  <object id="70" name="Talk Daenny" type="event" x="176" y="496" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_daenny,pre_battle"/>
+    <property name="act2" value="add_monster eaglace,42,spyder_dragonscave_daenny,5,10"/>
+    <property name="act3" value="start_battle player,spyder_dragonscave_daenny"/>
+    <property name="act4" value="char_talk spyder_dragonscave_daenny,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_daenny"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_daenny"/>
+   </properties>
+  </object>
+  <object id="71" name="Create Benden" type="event" x="64" y="240" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_benden,4,15"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_benden"/>
+   </properties>
+  </object>
+  <object id="72" name="Talk Benden" type="event" x="96" y="224" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_benden,pre_battle"/>
+    <property name="act2" value="add_monster dragarbor,41,spyder_dragonscave_benden,5,10"/>
+    <property name="act3" value="add_monster sapragon,43,spyder_dragonscave_benden,5,10"/>
+    <property name="act4" value="start_battle player,spyder_dragonscave_benden"/>
+    <property name="act5" value="char_talk spyder_dragonscave_benden,post_battle_lose"/>
+    <property name="act6" value="set_monster_health"/>
+    <property name="act7" value="set_monster_status"/>
+    <property name="behav1" value="talk spyder_dragonscave_benden"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_benden"/>
+   </properties>
+  </object>
+  <object id="74" name="Get Drokoro" type="event" x="224" y="32" width="64" height="32">
+   <properties>
+    <property name="act1" value="translated_dialog spyder_dragonscave_drokoro1"/>
+    <property name="act2" value="wild_encounter drokoro,50,3,,cave"/>
+    <property name="act3" value="set_variable dragonscavedrokoro:yes"/>
+    <property name="act4" value="remove_npc spyder_drokoro"/>
+    <property name="cond1" value="is char_facing_tile player"/>
+    <property name="cond2" value="is button_pressed INTERACT"/>
+    <property name="cond3" value="not variable_set dragonscavedrokoro:yes"/>
+   </properties>
+  </object>
+  <object id="76" name="Create Mal" type="event" x="192" y="96" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_mal,12,6"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_mal"/>
+    <property name="cond2" value="not variable_set dragonscavemal:yes"/>
+   </properties>
+  </object>
+  <object id="78" name="Create Ray" type="event" x="288" y="80" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_ray,18,3"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_ray"/>
+    <property name="cond2" value="not battle_outcome player,won,spyder_dragonscave_ray"/>
+   </properties>
+  </object>
+  <object id="80" name="Create Lucille" type="event" x="160" y="32" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_dragonscave_lucille,10,2"/>
+    <property name="cond1" value="not char_exists spyder_dragonscave_lucille"/>
+    <property name="cond2" value="not battle_outcome player,won,spyder_dragonscave_lucille"/>
+   </properties>
+  </object>
+  <object id="82" name="Create Tru" type="event" x="288" y="96" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_nimrod_tru,18,6"/>
+    <property name="act2" value="char_face spyder_nimrod_tru,up"/>
+    <property name="cond1" value="not char_exists spyder_nimrod_tru"/>
+    <property name="cond2" value="not battle_outcome player,won,spyder_dragonscave_ray"/>
+   </properties>
+  </object>
+  <object id="88" name="Benden Defeated" type="event" x="160" y="48" width="16" height="48">
+   <properties>
+    <property name="act1" value="char_face spyder_dragonscave_ray,left"/>
+    <property name="act2" value="char_face spyder_nimrod_tru,left"/>
+    <property name="act3" value="translated_dialog spyder_dragonscave_mallory3"/>
+    <property name="act4" value="char_face spyder_dragonscave_benden,right"/>
+    <property name="act5" value="translated_dialog spyder_dragonscave_benden4"/>
+    <property name="act6" value="set_variable dragonscavebenden2:yes"/>
+    <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_benden"/>
+    <property name="cond2" value="not variable_set dragonscavebenden2:yes"/>
+    <property name="cond3" value="is char_at player"/>
+    <property name="cond4" value="not char_defeated player"/>
+   </properties>
+  </object>
+  <object id="90" name="Teleport to Cotton Tunnel" type="event" x="256" y="16" width="16" height="16">
+   <properties>
+    <property name="act1" value="transition_teleport player,spyder_cotton_tunnel.tmx,3,16,0.3"/>
+    <property name="act2" value="char_face player,up"/>
+    <property name="cond1" value="is char_at player"/>
+    <property name="cond2" value="is char_facing player,up"/>
+    <property name="cond3" value="is variable_set dragonscavedrokoro:yes"/>
+   </properties>
+  </object>
+  <object id="91" name="Environment" type="event" x="16" y="0" width="16" height="16">
+   <properties>
+    <property name="act1" value="set_environment cave"/>
+    <property name="cond1" value="not environment_is cave"/>
+   </properties>
+  </object>
+  <object id="92" name="Talk Tomas" type="event" x="240" y="528" width="48" height="16">
+   <properties>
+    <property name="act1" value="lock_controls"/>
+    <property name="act2" value="pathfind_to_char player,spyder_dragonscave_tomas"/>
+    <property name="act3" value="char_face player,spyder_dragonscave_tomas"/>
+    <property name="act4" value="char_talk spyder_dragonscave_tomas,pre_battle"/>
+    <property name="act5" value="unlock_controls"/>
+    <property name="act6" value="add_monster allagon,40,spyder_dragonscave_tomas,5,10"/>
+    <property name="act7" value="start_battle player,spyder_dragonscave_tomas"/>
+    <property name="act8" value="char_talk spyder_dragonscave_tomas,post_battle_lose"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_tomas"/>
+    <property name="cond2" value="is char_at player"/>
+    <property name="cond3" value="not char_defeated player"/>
+   </properties>
+  </object>
+  <object id="93" name="Talk Daenny" type="event" x="192" y="432" width="16" height="64">
+   <properties>
+    <property name="act1" value="lock_controls"/>
+    <property name="act2" value="pathfind_to_char player,spyder_dragonscave_daenny"/>
+    <property name="act3" value="char_face player,spyder_dragonscave_daenny"/>
+    <property name="act4" value="char_talk spyder_dragonscave_daenny,pre_battle"/>
+    <property name="act5" value="unlock_controls"/>
+    <property name="act6" value="add_monster eaglace,42,spyder_dragonscave_daenny,5,10"/>
+    <property name="act7" value="start_battle player,spyder_dragonscave_daenny"/>
+    <property name="act8" value="char_talk spyder_dragonscave_daenny,post_battle_lose"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_daenny"/>
+    <property name="cond2" value="is char_at player"/>
+    <property name="cond3" value="not char_defeated player"/>
+   </properties>
+  </object>
+  <object id="94" name="Talk Cailin" type="event" x="128" y="416" width="32" height="16">
+   <properties>
+    <property name="act1" value="lock_controls"/>
+    <property name="act2" value="pathfind_to_char player,spyder_dragonscave_cailin"/>
+    <property name="act3" value="char_face player,spyder_dragonscave_cailin"/>
+    <property name="act4" value="char_talk spyder_dragonscave_cailin,pre_battle"/>
+    <property name="act5" value="unlock_controls"/>
+    <property name="act6" value="add_monster dragarbor,41,spyder_dragonscave_cailin,5,10"/>
+    <property name="act7" value="start_battle player,spyder_dragonscave_cailin"/>
+    <property name="act8" value="char_talk spyder_dragonscave_cailin,post_battle_lose"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_cailin"/>
+    <property name="cond2" value="is char_at player"/>
+    <property name="cond3" value="not char_defeated player"/>
+   </properties>
+  </object>
+  <object id="95" name="Talk Lessa" type="event" x="256" y="336" width="16" height="48">
+   <properties>
+    <property name="act1" value="lock_controls"/>
+    <property name="act2" value="pathfind_to_char player,spyder_dragonscave_lessa"/>
+    <property name="act3" value="char_face player,spyder_dragonscave_lessa"/>
+    <property name="act4" value="char_talk spyder_dragonscave_lessa,pre_battle"/>
+    <property name="act5" value="unlock_controls"/>
+    <property name="act6" value="add_monster allagon,42,spyder_dragonscave_lessa,5,10"/>
+    <property name="act7" value="start_battle player,spyder_dragonscave_lessa"/>
+    <property name="act8" value="char_talk spyder_dragonscave_lessa,post_battle_lose"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_lessa"/>
+    <property name="cond2" value="is char_at player"/>
+    <property name="cond3" value="not char_defeated player"/>
+   </properties>
+  </object>
+  <object id="96" name="Talk Griffin" type="event" x="112" y="528" width="16" height="80">
+   <properties>
+    <property name="act1" value="lock_controls"/>
+    <property name="act2" value="pathfind_to_char player,spyder_dragonscave_griffin"/>
+    <property name="act3" value="char_face player,spyder_dragonscave_griffin"/>
+    <property name="act4" value="char_talk spyder_dragonscave_griffin,pre_battle"/>
+    <property name="act5" value="unlock_controls"/>
+    <property name="act6" value="add_monster bigfin,40,spyder_dragonscave_griffin,5,10"/>
+    <property name="act7" value="start_battle player,spyder_dragonscave_griffin"/>
+    <property name="act8" value="char_talk spyder_dragonscave_griffin,post_battle_lose"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_griffin"/>
+    <property name="cond2" value="is char_at player"/>
+    <property name="cond3" value="not char_defeated player"/>
+   </properties>
+  </object>
+  <object id="97" name="Talk Benden" type="event" x="80" y="240" width="16" height="16">
+   <properties>
+    <property name="act01" value="lock_controls"/>
+    <property name="act02" value="pathfind_to_char player,spyder_dragonscave_benden"/>
+    <property name="act03" value="char_face player,spyder_dragonscave_benden"/>
+    <property name="act04" value="char_talk spyder_dragonscave_benden,pre_battle"/>
+    <property name="act05" value="unlock_controls"/>
+    <property name="act06" value="add_monster dragarbor,41,spyder_dragonscave_benden,5,10"/>
+    <property name="act07" value="add_monster sapragon,43,spyder_dragonscave_benden,5,10"/>
+    <property name="act08" value="start_battle player,spyder_dragonscave_benden"/>
+    <property name="act09" value="char_talk spyder_dragonscave_benden,post_battle_lose"/>
+    <property name="act10" value="set_monster_health"/>
+    <property name="act11" value="set_monster_status"/>
+    <property name="act12" value="char_stop player"/>
+    <property name="act13" value="screen_transition 1"/>
+    <property name="act14" value="wait 0.5"/>
+    <property name="act15" value="unlock_controls"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_benden"/>
+    <property name="cond2" value="is char_at player"/>
+    <property name="cond3" value="not char_defeated player"/>
+   </properties>
+  </object>
+  <object id="98" name="Talk Ray and Tru" type="event" x="256" y="80" width="16" height="32">
+   <properties>
+    <property name="act1" value="lock_controls"/>
+    <property name="act2" value="pathfind_to_char player,spyder_dragonscave_ray"/>
+    <property name="act30" value="char_face player,spyder_dragonscave_ray"/>
+    <property name="act40" value="char_talk spyder_dragonscave_ray,pre_battle"/>
+    <property name="act41" value="pathfind_to_char player,spyder_nimrod_tru"/>
+    <property name="act42" value="char_face player,spyder_nimrod_tru"/>
+    <property name="act43" value="translated_dialog spyder_dragonscave_tru1"/>
+    <property name="act50" value="unlock_controls"/>
+    <property name="act60" value="add_monster ghosteeth,45,spyder_dragonscave_ray,5,10"/>
+    <property name="act61" value="add_monster embazook,45,spyder_dragonscave_ray,5,10"/>
+    <property name="act62" value="add_monster arthrobolt,45,spyder_dragonscave_ray,5,10"/>
+    <property name="act63" value="add_monster hydrone,45,spyder_dragonscave_ray,5,10"/>
+    <property name="act70" value="start_double_battle player,spyder_dragonscave_ray"/>
+    <property name="act80" value="char_talk spyder_dragonscave_ray,post_battle_lose"/>
+    <property name="act81" value="translated_dialog spyder_dragonscave_tru2"/>
+    <property name="act82" value="pathfind spyder_dragonscave_ray,18,5"/>
+    <property name="act83" value="pathfind spyder_nimrod_tru,18,6"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_ray"/>
+    <property name="cond2" value="is char_at player"/>
+    <property name="cond3" value="not char_defeated player"/>
+   </properties>
+  </object>
+  <object id="100" name="Talk Lucille and Mal" type="event" x="176" y="48" width="16" height="48">
+   <properties>
+    <property name="act1" value="lock_controls"/>
+    <property name="act2" value="pathfind_to_char player,spyder_dragonscave_lucille"/>
+    <property name="act3" value="char_face player,spyder_dragonscave_lucille"/>
+    <property name="act30" value="char_talk spyder_dragonscave_lucille,pre_battle"/>
+    <property name="act31" value="pathfind_to_char player,spyder_dragonscave_mal"/>
+    <property name="act32" value="char_face player,spyder_dragonscave_mal"/>
+    <property name="act40" value="char_talk spyder_dragonscave_mal,pre_battle"/>
+    <property name="act50" value="unlock_controls"/>
+    <property name="act60" value="add_monster coleorus,45,spyder_dragonscave_lucille,5,10"/>
+    <property name="act61" value="add_monster djinnbo,45,spyder_dragonscave_lucille,5,10"/>
+    <property name="act70" value="start_double_battle player,spyder_dragonscave_lucille"/>
+    <property name="act80" value="char_talk spyder_dragonscave_lucille,post_battle_lose"/>
+    <property name="act81" value="char_talk spyder_dragonscave_mal,post_battle_lose"/>
+    <property name="act90" value="set_variable dragonscavemal:yes"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_lucille"/>
+    <property name="cond2" value="is char_at player"/>
+    <property name="cond3" value="not char_defeated player"/>
+    <property name="cond4" value="is variable_set dragonscavebenden2:yes"/>
+   </properties>
+  </object>
+  <object id="103" name="Create Drokoro" type="event" x="224" y="48" width="16" height="16">
+   <properties>
+    <property name="act1" value="create_npc spyder_drokoro,12,4"/>
+    <property name="cond1" value="not char_exists spyder_drokoro"/>
+    <property name="cond2" value="not variable_set dragonscavedrokoro:yes"/>
+   </properties>
+  </object>
+  <object id="104" name="Remove Drokoro" type="event" x="160" y="16" width="16" height="16">
+   <properties>
+    <property name="act1" value="remove_collision drokoro"/>
+    <property name="cond1" value="is variable_set dragonscavedrokoro:yes"/>
+   </properties>
+  </object>
+  <object id="89" name="Encounters" type="event" x="16" y="208" width="16" height="16">
+   <properties>
+    <property name="act1" value="random_encounter spyder_dragonscave,0.3"/>
+    <property name="cond1" value="not battle_outcome player,won,spyder_dragonscave_benden"/>
+    <property name="cond2" value="is check_char_parameter player,moving,1"/>
+   </properties>
+  </object>
+  <object id="106" name="Post Talk Cailin" type="event" x="176" y="528" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_cailin,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_cailin"/>
+    <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_cailin"/>
+   </properties>
+  </object>
+  <object id="107" name="Post Talk Daenny" type="event" x="192" y="528" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_daenny,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_daenny"/>
+    <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_daenny"/>
+   </properties>
+  </object>
+  <object id="108" name="Post Talk Tomas" type="event" x="176" y="544" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_tomas,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_tomas"/>
+    <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_tomas"/>
+   </properties>
+  </object>
+  <object id="109" name="Post Talk Griffin" type="event" x="192" y="544" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_griffin,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_griffin"/>
+    <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_griffin"/>
+   </properties>
+  </object>
+  <object id="110" name="Post Talk Lessa" type="event" x="208" y="528" width="16" height="16">
+   <properties>
+    <property name="act1" value="char_talk spyder_dragonscave_lessa,post_battle_lose"/>
+    <property name="behav1" value="talk spyder_dragonscave_lessa"/>
+    <property name="cond1" value="is battle_outcome player,won,spyder_dragonscave_lessa"/>
+   </properties>
+  </object>
+   <object id="1442" name="Track dragonscave" type="event" x="0" y="0" width="320" height="640">
+   <properties>
+    <property name="act1" value="add_tracker player,dragonscave"/>
+    <property name="cond1" value="is char_at player"/>
+    <property name="cond2" value="not tracker player,dragonscave"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
