@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10151d">
+<title>TUXEMON｜太康年間遊戲資料庫</title>
+<style>
+:root{color-scheme:dark;--bg:#10151d;--panel:#18222d;--line:#354454;--ink:#f4f1df;--muted:#aebbc5;--gold:#e4c56b;--mint:#8bd5ba;--red:#e88478}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -15%,#314456 0,#10151d 54%);color:var(--ink);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;min-height:100vh}
+a{color:var(--gold)}.wrap{width:min(1080px,calc(100% - 28px));margin:auto;padding:32px 0 56px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px;color:var(--muted);font-size:12px;letter-spacing:.12em}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:34px;height:34px;border:2px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:20px;box-shadow:4px 4px 0 #080c10}
+.hero{border:1px solid var(--line);background:linear-gradient(140deg,rgba(27,43,57,.96),rgba(17,25,34,.96));padding:clamp(22px,5vw,48px);position:relative;overflow:hidden;box-shadow:0 18px 60px #0006}
+.hero:after{content:"";position:absolute;right:-35px;top:-60px;width:250px;height:250px;border:1px solid #d9bd6044;transform:rotate(45deg);box-shadow:0 0 0 22px #d9bd6008,0 0 0 44px #d9bd6008}
+.kicker{font-size:11px;color:var(--mint);letter-spacing:.22em;text-transform:uppercase}
+h1{font-size:clamp(34px,7vw,68px);line-height:1;margin:16px 0 14px;letter-spacing:.06em;color:#fff3cf;text-shadow:4px 4px #000}
+.sub{max-width:650px;color:var(--muted);font:15px/1.8 system-ui,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chip{border:1px solid var(--line);padding:7px 10px;color:#d7e1e8;font-size:11px;background:#101820}
+.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin-top:16px}.panel{border:1px solid var(--line);background:var(--panel);padding:20px;min-width:0}.panel h2{font-size:15px;margin:0 0 14px;color:var(--gold);letter-spacing:.08em}.panel p{font:14px/1.75 system-ui,sans-serif;color:var(--muted);margin:0 0 12px}
+.preview{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated;background:#070c12;border:1px solid #506174}
+.actions{display:grid;gap:10px;margin-top:14px}.action{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid var(--line);background:#111a23;text-decoration:none;color:var(--ink);font-size:13px;transition:.15s}.action:hover{border-color:var(--gold);transform:translateY(-1px)}.action small{color:var(--muted);font-size:10px}.note{border-left:3px solid var(--red);padding:11px 13px;background:#311e20;color:#f0c4bc;font:13px/1.7 system-ui,sans-serif;margin-top:12px}
+.status{display:flex;align-items:center;gap:9px;color:var(--muted);font:12px system-ui,sans-serif;margin-top:14px}.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 9px #e4c56b88}
+footer{margin-top:22px;border-top:1px solid var(--line);padding-top:16px;color:#8999a7;font:11px/1.7 system-ui,sans-serif;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.top{align-items:flex-start}.hero:after{opacity:.4}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">
+    <div class="brand"><div class="mark">T</div><span>TAIKANG GAME ARCHIVE</span></div>
+    <span>OPEN SOURCE RPG / WEB PORTAL</span>
+  </div>
+  <section class="hero">
+    <div class="kicker">Monster Fighting Role-Playing Game</div>
+    <h1>TUXEMON</h1>
+    <div class="sub">一款以怪物收集、回合制戰鬥與探索為核心的開源 RPG。此入口整合原作資訊、原始碼與執行方式；原作程式保存在本專案的獨立目錄，不與《太康年間》主遊戲混合。</div>
+    <div class="chips"><span class="chip">PYTHON / PYGAME-CE</span><span class="chip">TURN-BASED BATTLE</span><span class="chip">TILED MAPS</span><span class="chip">GPL-3.0+</span></div>
+  </section>
+  <section class="grid">
+    <div class="panel">
+      <h2>PROJECT PREVIEW</h2>
+      <img class="preview" src="https://www.tuxemon.org/images/featurette-01.png" alt="Tuxemon official game screenshot" onerror="this.style.display='none'">
+      <p style="margin-top:13px">原作包含地圖探索、NPC 對話、怪物圖鑑、道具、技能與回合制戰鬥，遊戲資料可透過 JSON 與 Tiled 地圖擴充。</p>
+      <div class="status"><span class="dot"></span><span>本入口已部署為 GitHub Pages 靜態網站</span></div>
+    </div>
+    <div class="panel">
+      <h2>ACCESS</h2>
+      <div class="actions">
+        <a class="action" href="https://github.com/annynn1990/dos-rpg/tree/main/tuxemon"><span>本專案內的 Tuxemon 原始碼</span><small>GITHUB ↗</small></a>
+        <a class="action" href="https://github.com/Tuxemon/Tuxemon"><span>上游官方原始碼</span><small>UPSTREAM ↗</small></a>
+        <a class="action" href="https://www.tuxemon.org/download.html"><span>官方桌面版下載</span><small>DOWNLOAD ↗</small></a>
+        <a class="action" href="https://www.tuxemon.org/"><span>Tuxemon 官方網站</span><small>WEBSITE ↗</small></a>
+        <a class="action" href="https://tuxemon.readthedocs.io/en/latest/"><span>遊戲文件與開發指南</span><small>DOCS ↗</small></a>
+      </div>
+      <div class="note"><strong>瀏覽器遊玩狀態：</strong>目前這是網頁入口，不是原作的 WebAssembly 移植版。原作使用 Python、Pygame-CE 等桌面依賴，不能只靠 GitHub Pages 靜態託管直接執行。此頁不會假裝已經能在瀏覽器內玩原版遊戲。</div>
+    </div>
+  </section>
+  <footer><span>TUXEMON is an independent open-source project. This portal is an unofficial access page.</span><span><a href="https://github.com/annynn1990/dos-rpg">DOS RPG repository</a></span></footer>
+</main>
+</body>
+</html>
